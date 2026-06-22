@@ -1,0 +1,5162 @@
+:root {
+  /* colors accent */
+  --primary-color: #1f6f5f;
+  --section-color-1: #ffffff;
+  --section-color-2: #f5f5f5;
+  --accent-color-dark: #000000;
+  --accent-color-light: #ffffff;
+
+  /* text colors */
+  --text-color-dark: #000000;
+  --text-color-light: #ffffff;
+
+  /* border radius */
+  --border-radius-xlarge: 50%;
+  --border-radius-large: 14px;
+  --border-radius-small: 6px;
+
+  /* border solid */
+  --border-solid-large-dark: 4px solid var(--accent-color-dark);
+  --border-solid-medium-dark: 2px solid var(--accent-color-dark);
+  --border-solid-large-light: 4px solid var(--accent-color-light);
+  --border-solid-medium-light: 2px solid var(--accent-color-light);
+
+  /* box shadows */
+  --box-shadow-large: 0 0px 10px rgba(0, 0, 0, 0.6);
+  --box-shadow-medium: 0 0px 10px rgba(0, 0, 0, 0.4);
+
+  /* headings */
+  --heading-desktop-1280px: 40px;
+  --heading-desktop-1024px: 36px;
+  --heading-tablet-768px: 32px;
+  --heading-mobile-480px: 28px;
+
+  /* subheadings */
+  --subheading-desktop-1280px: 24px;
+  --subheading-desktop-1024px: 22px;
+  --subheading-tablet-768px: 20px;
+  --subheading-mobile-480px: 18px;
+
+  /* headline */
+  --headline-desktop-1280px: 22px;
+  --headline-desktop-1024px: 20px;
+  --headline-tablet-768px: 18px;
+  --headline-mobile-480px: 16px;
+
+  /* Paragraphs */
+  --paragraph-desktop-1280px: 17px;
+  --paragraph-desktop-1024px: 16px;
+  --paragraph-tablet-768px: 15px;
+  --paragraph-mobile-480px: 14px;
+
+  /* weight */
+  --font-weight-light: 300;
+  --font-weight-normal: 500;
+  --font-weight-bold: 700;
+
+  /* Font */
+  --font-main: "Inter", sans-serif;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+body {
+  font-family: var(--font-main);
+}
+
+/* First Header Styles */
+header.header {
+  max-width: 100vw;
+  height: 50px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9;
+  background-color: var(--section-color-1);
+  box-shadow: var(--box-shadow-large);
+}
+
+header.header div.main-header {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 0 30px;
+}
+
+header.header div.main-header div.header-logo {
+  width: auto;
+  height: 50px;
+}
+
+header.header div.main-header div.header-logo img {
+  width: 100%;
+  height: 100%;
+}
+
+header.header div.main-header nav.header-nav {
+  display: none;
+}
+/* Last Header Styles */
+
+/* First Home Page Styles */
+/* First Hero Section */
+main section.hero-section-home {
+  max-width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 0 20px;
+  background-image: url(/images/home/hero/hero.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+main section.hero-section-home div.main-hero {
+  width: 90%;
+  height: auto;
+  color: var(--text-color-light);
+}
+
+main section.hero-section-home div.main-hero div.hero-title {
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: var(--border-radius-large);
+}
+
+main section.hero-section-home div.main-hero div.hero-title h1 {
+  margin-bottom: 10px;
+  font-size: var(--heading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.2;
+}
+
+main section.hero-section-home div.main-hero div.hero-title p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+}
+
+main section.hero-section-home div.main-hero div.hero-title p a {
+  color: inherit;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+main section.hero-section-home div.main-hero div.hero-title p a:hover {
+  text-decoration: underline;
+}
+
+main section.hero-section-home div.main-hero div.hero-button {
+  width: 100%;
+  height: auto;
+}
+
+main section.hero-section-home div.main-hero div.hero-button {
+  display: flex;
+  gap: 20px;
+}
+
+main section.hero-section-home div.main-hero div.hero-button button#contact-button {
+  width: 60%;
+  height: 40px;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  border: var(--border-solid-medium-light);
+  border-radius: var(--border-radius-large);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+main section.hero-section-home div.main-hero div.hero-button button#contact-button:hover {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+main section.hero-section-home div.main-hero div.hero-button button#products-button {
+  width: 40%;
+  height: 40px;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  background-color: rgba(0, 0, 0, 0.4);
+  color: var(--text-color-light);
+  border: var(--border-solid-medium-light);
+  border-radius: var(--border-radius-large);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+main section.hero-section-home div.main-hero div.hero-button button#products-button:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+main section.hero-section-home div.main-hero div.hero-button button#contact-button a,
+main section.hero-section-home div.main-hero div.hero-button button#products-button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  text-decoration: none;
+  color: inherit;
+}
+
+main section.hero-section-home div.main-hero div.hero-button button#contact-button a svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--accent-color-light);
+}
+/* Last Hero Section */
+
+/* First Branding Section */
+main section.branding-section-home {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.branding-section-home div.branding-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 30px;
+}
+
+main section.branding-section-home div.branding-card div.experience-card,
+main section.branding-section-home div.branding-card div.population-card,
+main section.branding-section-home div.branding-card div.client-card,
+main section.branding-section-home div.branding-card div.quality-card {
+  width: 80%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  background-color: var(--secondary-color);
+  border-radius: var(--border-radius-large);
+  box-shadow: var(--box-shadow-medium);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+main section.branding-section-home div.branding-card div.experience-card:hover,
+main section.branding-section-home div.branding-card div.population-card:hover,
+main section.branding-section-home div.branding-card div.client-card:hover,
+main section.branding-section-home div.branding-card div.quality-card:hover {
+  box-shadow: var(--box-shadow-large);
+  transform: translateY(-8px);
+}
+
+main section.branding-section-home div.branding-card div.experience-card div.experience-icon,
+main section.branding-section-home div.branding-card div.population-card div.population-icon,
+main section.branding-section-home div.branding-card div.client-card div.client-icon,
+main section.branding-section-home div.branding-card div.quality-card div.quality-icon {
+  width: 80px;
+  height: 80px;
+}
+
+main section.branding-section-home div.branding-card div.experience-card div.experience-icon img,
+main section.branding-section-home div.branding-card div.population-card div.population-icon img,
+main section.branding-section-home div.branding-card div.client-card div.client-icon img,
+main section.branding-section-home div.branding-card div.quality-card div.quality-icon img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.branding-section-home div.branding-card div.experience-card div.experience-desc h4,
+main section.branding-section-home div.branding-card div.population-card div.population-desc h4,
+main section.branding-section-home div.branding-card div.client-card div.client-desc h4,
+main section.branding-section-home div.branding-card div.quality-card div.quality-desc h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 6px;
+}
+
+main section.branding-section-home div.branding-card div.experience-card div.experience-desc p,
+main section.branding-section-home div.branding-card div.population-card div.population-desc p,
+main section.branding-section-home div.branding-card div.client-card div.client-desc p,
+main section.branding-section-home div.branding-card div.quality-card div.quality-desc p {
+  font-size: var(--paragraph-mobile-480px);
+}
+/* Last Branding Section */
+
+/* First About Section */
+main section.about-section-home {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+  margin-bottom: 60px;
+}
+
+main section.about-section-home div.main-about {
+  width: 100%;
+}
+
+main section.about-section-home div.main-about div.about-img {
+  display: none;
+}
+
+main section.about-section-home div.main-about div.about-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+main section.about-section-home div.main-about div.about-title p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+main section.about-section-home div.main-about div.about-title div.vm-card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+main section.about-section-home div.main-about div.about-title div.vm-card div.visi,
+main section.about-section-home div.main-about div.about-title div.vm-card div.misi {
+  display: flex;
+  flex: 1;
+  gap: 20px;
+}
+
+main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-icon,
+main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-icon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: var(--border-radius-large);
+  overflow: hidden;
+}
+
+main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-icon img,
+main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-icon img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-description h4,
+main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-description h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-description p,
+main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-description p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+}
+/* First About Section */
+
+/* First System Section */
+main section.system-section-home {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+  background-color: var(--section-color-2);
+}
+
+main section.system-section-home div.system-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+}
+
+main section.system-section-home div.system-card {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+main section.system-section-home div.system-card div.health-card,
+main section.system-section-home div.system-card div.cage-card,
+main section.system-section-home div.system-card div.envoirement-card,
+main section.system-section-home div.system-card div.delivery-card {
+  width: 100%;
+  height: auto;
+  padding: 4px;
+  transition: all 0.3s ease;
+}
+
+main section.system-section-home div.system-card div.health-card:hover,
+main section.system-section-home div.system-card div.cage-card:hover,
+main section.system-section-home div.system-card div.envoirement-card:hover,
+main section.system-section-home div.system-card div.delivery-card:hover {
+  transform: translateY(-8px);
+}
+
+main section.system-section-home div.system-card div.health-card div.health-img,
+main section.system-section-home div.system-card div.cage-card div.cage-img,
+main section.system-section-home div.system-card div.envoirement-card div.envoirement-img,
+main section.system-section-home div.system-card div.delivery-card div.delivery-img {
+  width: 100%;
+  height: 200px;
+  border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+  overflow: hidden;
+}
+
+main section.system-section-home div.system-card div.health-card div.health-img img,
+main section.system-section-home div.system-card div.cage-card div.cage-img img,
+main section.system-section-home div.system-card div.envoirement-card div.envoirement-img img,
+main section.system-section-home div.system-card div.delivery-card div.delivery-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.system-section-home div.system-card div.health-card div.health-desc,
+main section.system-section-home div.system-card div.cage-card div.cage-desc,
+main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc,
+main section.system-section-home div.system-card div.delivery-card div.delivery-desc {
+  margin-top: 10px;
+  padding: 0 10px;
+}
+
+main section.system-section-home div.system-card div.health-card div.health-desc h4,
+main section.system-section-home div.system-card div.cage-card div.cage-desc h4,
+main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc h4,
+main section.system-section-home div.system-card div.delivery-card div.delivery-desc h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.system-section-home div.system-card div.health-card div.health-desc ul,
+main section.system-section-home div.system-card div.cage-card div.cage-desc ul,
+main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc ul,
+main section.system-section-home div.system-card div.delivery-card div.delivery-desc ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+main section.system-section-home div.system-card div.health-card div.health-desc ul li p,
+main section.system-section-home div.system-card div.cage-card div.cage-desc ul li p,
+main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc ul li p,
+main section.system-section-home div.system-card div.delivery-card div.delivery-desc ul li p {
+  font-size: var(--paragraph-mobile-480px);
+  margin-bottom: 6px;
+}
+/* Last System Section */
+
+/* First Product Section */
+main section.adultcow-section-home {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.adultcow-section-home div.adultcow-title {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+main section.adultcow-section-home div.adultcow-title div.adultcow-icon {
+  width: 200px;
+  height: auto;
+}
+
+main section.adultcow-section-home div.adultcow-title div.adultcow-icon img {
+  width: 100%;
+  height: auto;
+}
+
+main section.adultcow-section-home div.adultcow-title div.adultcow-description {
+  width: 100%;
+  height: auto;
+}
+
+main section.adultcow-section-home div.adultcow-title div.adultcow-description h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.adultcow-section-home div.adultcow-title div.adultcow-description p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+  margin: 10px 0;
+}
+
+main section.adultcow-section-home div.adultcow-card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card,
+main section.adultcow-section-home div.adultcow-card div.po-card,
+main section.adultcow-section-home div.adultcow-card div.simental-card,
+main section.adultcow-section-home div.adultcow-card div.bali-card {
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 10px;
+  border-radius: 23px;
+  box-shadow: var(--box-shadow-medium);
+  transition: all 0.3s ease;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card:hover,
+main section.adultcow-section-home div.adultcow-card div.po-card:hover,
+main section.adultcow-section-home div.adultcow-card div.simental-card:hover,
+main section.adultcow-section-home div.adultcow-card div.bali-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--box-shadow-large);
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-img,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-img,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-img,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-img {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-img img,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-img img,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-img img,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-description,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description {
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description h4,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-description h4,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description h4,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  padding: 10px 0;
+  box-sizing: border-box;
+  color: var(--primary-color);
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy,
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-age,
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-price,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-heavy,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-age,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-price,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-heavy,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-age,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-price,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-heavy,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-age,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-price {
+  display: flex;
+  justify-content: space-between;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-age p,
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-price p,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-heavy p,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-age p,
+main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-price p,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-heavy p,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-age p,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-price p,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-heavy p,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-age p,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-price p {
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.6;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button,
+main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button {
+  width: 100%;
+  height: 40px;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button button#adult-button,
+main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button button#adult-button,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button button#adult-button,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button button#adult-button {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  border: var(--border-solid-medium-light);
+  border-radius: var(--border-radius-large);
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button button#adult-button:hover,
+main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button button#adult-button:hover,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button button#adult-button:hover,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button button#adult-button:hover {
+  background-color: var(--accent-color-dark);
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button button#adult-button a,
+main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button button#adult-button a,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button button#adult-button a,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button button#adult-button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button button#adult-button svg,
+main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button button#adult-button svg,
+main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button button#adult-button svg,
+main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button button#adult-button svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--accent-color-light);
+}
+/* Last Product Section */
+
+/* First Gallery Section */
+main section.gallery-section-home {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+  background-color: var(--section-color-2);
+}
+
+main section.gallery-section-home div.gallery-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+main section.gallery-section-home div.gallery-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+main section.gallery-section-home div.gallery-card img {
+  width: 41%;
+  height: 200px;
+  border-radius: var(--border-radius-large);
+  padding: 4px;
+  object-fit: cover;
+  margin-bottom: 40px;
+  transition: all 0.3s ease;
+}
+
+main section.gallery-section-home div.gallery-card img:hover {
+  transform: translateY(-8px);
+}
+
+main section.gallery-section-home div.gallery-button {
+  width: 200px;
+  height: 40px;
+  border-radius: var(--border-radius-large);
+  overflow: hidden;
+  margin: auto;
+}
+
+main section.gallery-section-home div.gallery-button button#gallery-button {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background-color: var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+main section.gallery-section-home div.gallery-button button#gallery-button:hover {
+  background-color: var(--accent-color-dark);
+}
+
+main section.gallery-section-home div.gallery-button button#gallery-button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-weight-bold);
+  color: var(--text-color-light);
+  text-decoration: none;
+}
+/* Last Gallery Section */
+/* Last Home Page Styles */
+
+/* First About Page Styles */
+/* First Hero Section */
+main section.hero-section-about {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  max-width: 100vw;
+  padding: 0 20px;
+  background-image: url(/images/about/hero-about/about-hero.png);
+  background-size: cover;
+  background-position: center;
+}
+
+main section.hero-section-about div.main-hero {
+  width: 90%;
+  height: auto;
+  color: var(--text-color-light);
+}
+
+main section.hero-section-about div.main-hero div.hero-title {
+  border-radius: var(--border-radius-large);
+  background-color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+main section.hero-section-about div.main-hero div.hero-title h1 {
+  font-size: var(--heading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin: 20px 0;
+}
+
+main section.hero-section-about div.main-hero div.hero-title p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+}
+
+main section.hero-section-about div.main-hero div.hero-title p a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+  color: inherit;
+}
+
+main section.hero-section-about div.main-hero div.hero-title p a:hover {
+  text-decoration: underline;
+}
+
+main section.hero-section-about div.main-hero div.hero-button {
+  width: 100%;
+  height: auto;
+}
+
+main section.hero-section-about div.main-hero div.hero-button {
+  display: flex;
+  gap: 20px;
+}
+
+main section.hero-section-about div.main-hero div.hero-button button#contact-button {
+  width: 100%;
+  height: 40px;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  border: var(--border-solid-medium-light);
+  border-radius: var(--border-radius-large);
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+main section.hero-section-about div.main-hero div.hero-button button#contact-button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: inherit;
+  text-decoration: none;
+}
+
+main section.hero-section-about div.main-hero div.hero-button button#contact-button svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--accent-color-light);
+}
+
+main section.hero-section-about div.main-hero div.hero-button button#contact-button:hover {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+/* Last Hero Section */
+
+/* First About Section */
+main section.about-section-about {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.about-section-about div.main-about {
+  width: 100%;
+}
+
+main section.about-section-about div.main-about div.about-img {
+  display: none;
+}
+
+main section.about-section-about div.main-about div.about-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+main section.about-section-about div.main-about div.about-title p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+/* Last About Section */
+
+/* First Branding Section */
+main section.branding-section-about {
+  max-width: 100vw;
+  height: auto;
+  margin-bottom: 60px;
+  padding: 0 20px;
+}
+
+main section.branding-section-about div.branding-card {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+main section.branding-section-about div.branding-card div.experience-card,
+main section.branding-section-about div.branding-card div.population-card,
+main section.branding-section-about div.branding-card div.client-card,
+main section.branding-section-about div.branding-card div.quality-card {
+  width: 80%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-radius: var(--border-radius-large);
+  background-color: var(--secondary-color);
+  transition: all 0.3s ease;
+  box-shadow: var(--box-shadow-medium);
+  overflow: hidden;
+  padding: 0 20px;
+}
+
+main section.branding-section-about div.branding-card div.experience-card:hover,
+main section.branding-section-about div.branding-card div.population-card:hover,
+main section.branding-section-about div.branding-card div.client-card:hover,
+main section.branding-section-about div.branding-card div.quality-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--box-shadow-large);
+}
+
+main section.branding-section-about div.branding-card div.experience-card div.experience-icon,
+main section.branding-section-about div.branding-card div.population-card div.population-icon,
+main section.branding-section-about div.branding-card div.client-card div.client-icon,
+main section.branding-section-about div.branding-card div.quality-card div.quality-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--border-radius-xlarge);
+  overflow: hidden;
+}
+
+main section.branding-section-about div.branding-card div.experience-card div.experience-icon img,
+main section.branding-section-about div.branding-card div.population-card div.population-icon img,
+main section.branding-section-about div.branding-card div.client-card div.client-icon img,
+main section.branding-section-about div.branding-card div.quality-card div.quality-icon img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.branding-section-about div.branding-card div.experience-card div.experience-desc h4,
+main section.branding-section-about div.branding-card div.population-card div.population-desc h4,
+main section.branding-section-about div.branding-card div.client-card div.client-desc h4,
+main section.branding-section-about div.branding-card div.quality-card div.quality-desc h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 6px;
+}
+
+main section.branding-section-about div.branding-card div.experience-card div.experience-desc p,
+main section.branding-section-about div.branding-card div.population-card div.population-desc p,
+main section.branding-section-about div.branding-card div.client-card div.client-desc p,
+main section.branding-section-about div.branding-card div.quality-card div.quality-desc p {
+  font-size: var(--paragraph-mobile-480px);
+}
+/* Last Branding Section */
+
+/* First Value Section */
+main section.value-section-about {
+  max-width: 100vw;
+  height: auto;
+  background-color: var(--section-color-2);
+  padding: 60px 20px;
+}
+
+main section.value-section-about div.main-value {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+main section.value-section-about div.main-value div.core-value {
+  width: 100%;
+  height: auto;
+}
+
+main section.value-section-about div.main-value div.core-value div.core-title h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.value-section-about div.main-value div.core-value div.core-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin: 10px 0;
+}
+
+main section.value-section-about div.main-value div.core-value div.core-title p {
+  width: 100%;
+  font-size: var(--paragraph-mobile-480px);
+  color: var(--text-color-dark);
+  line-height: 1.5;
+  margin-bottom: 40px;
+}
+
+main section.value-section-about div.main-value div.core-value div.core-icon {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon,
+main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon,
+main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon,
+main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon {
+  width: 40%;
+}
+
+main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.icon,
+main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.icon,
+main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.icon,
+main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 20px;
+}
+
+main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.icon img,
+main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.icon img,
+main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.icon img,
+main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.icon img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.description h4,
+main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.description h4,
+main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description h4,
+main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-color-dark);
+}
+
+main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.description p,
+main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.description p,
+main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description p,
+main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.5;
+  color: var(--text-color-dark);
+  margin-top: 10px;
+}
+
+main section.value-section-about div.main-value div.visi-misi {
+  width: 100%;
+  height: 100%;
+}
+
+main section.value-section-about div.main-value div.visi-misi div.visi,
+main section.value-section-about div.main-value div.visi-misi div.misi {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: start;
+  gap: 20px;
+  flex-direction: column;
+}
+
+main section.value-section-about div.main-value div.visi-misi div.visi div.visi-icon,
+main section.value-section-about div.main-value div.visi-misi div.misi div.misi-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--border-radius-xlarge);
+  flex-grow: 0;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+main section.value-section-about div.main-value div.visi-misi div.visi div.visi-icon img,
+main section.value-section-about div.main-value div.visi-misi div.misi div.misi-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc h4,
+main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-color-dark);
+}
+
+main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.5;
+  color: var(--text-color-dark);
+  margin: 10px 0;
+}
+
+main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.5;
+  list-style: disc;
+  color: var(--text-color-dark);
+  margin-top: 10px;
+}
+/* Last Value Section */
+
+/* First Team Section */
+main section.team-section-about {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.team-section-about div.main-team {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+main section.team-section-about div.main-team div.team-title {
+  width: 100%;
+  height: auto;
+}
+
+main section.team-section-about div.main-team div.team-title h4 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.team-section-about div.main-team div.team-title h1 {
+  width: 100%;
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin: 10px 0;
+}
+
+main section.team-section-about div.main-team div.team-title p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+main section.team-section-about div.main-team div.team-title div.team-button {
+  width: 50%;
+  height: 40px;
+}
+
+main section.team-section-about div.main-team div.team-title div.team-button button {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: var(--border-radius-large);
+  background-color: var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+main section.team-section-about div.main-team div.team-title div.team-button button:hover {
+  background-color: var(--accent-color-dark);
+}
+
+main section.team-section-about div.main-team div.team-title div.team-button button a {
+  width: 100%;
+  height: 100%;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-color-light);
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+main section.team-section-about div.main-team div.team-title div.team-button button a svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--accent-color-light);
+}
+
+main section.team-section-about div.main-team div.team-card {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+main section.team-section-about div.main-team div.team-card div.health-team,
+main section.team-section-about div.main-team div.team-card div.feed-team,
+main section.team-section-about div.main-team div.team-card div.delivery-team {
+  width: 100%;
+  height: auto;
+}
+
+main section.team-section-about div.main-team div.team-card div.health-team div.healt-img,
+main section.team-section-about div.main-team div.team-card div.feed-team div.feed-img,
+main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-img {
+  width: 100%;
+  height: 200px;
+  border-radius: var(--border-radius-large);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+main section.team-section-about div.main-team div.team-card div.health-team div.healt-img:hover,
+main section.team-section-about div.main-team div.team-card div.feed-team div.feed-img:hover,
+main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-img:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--box-shadow-large);
+}
+
+main section.team-section-about div.main-team div.team-card div.health-team div.healt-img img,
+main section.team-section-about div.main-team div.team-card div.feed-team div.feed-img img,
+main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.team-section-about div.main-team div.team-card div.health-team div.health-desc,
+main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc,
+main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc {
+  width: 100%;
+  height: auto;
+  margin: 20px 0;
+}
+
+main section.team-section-about div.main-team div.team-card div.health-team div.health-desc h4,
+main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc h4,
+main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.team-section-about div.main-team div.team-card div.health-team div.health-desc p,
+main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc p,
+main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc p {
+  font-size: var(--paragraph-mobile-480px);
+  margin: 10px 0;
+  line-height: 1.5;
+}
+/* Last Team Section */
+/* Last About Page Styles */
+
+/* First Product Page Styles */
+/* First Hero Section */
+main section.hero-section-product {
+  max-width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 0 20px;
+  background-image: url(/images/product/hero-product/product-hero.png);
+  background-size: cover;
+  background-position: center;
+}
+
+main section.hero-section-product div.main-hero {
+  width: 90%;
+  height: auto;
+  color: var(--text-color-light);
+}
+
+main section.hero-section-product div.main-hero div.hero-title {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: var(--border-radius-large);
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+main section.hero-section-product div.main-hero div.hero-title h1 {
+  font-size: var(--heading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin: 20px 0;
+}
+
+main section.hero-section-product div.main-hero div.hero-title p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+}
+
+main section.hero-section-product div.main-hero div.hero-title p a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+main section.hero-section-product div.main-hero div.hero-title p a:hover {
+  text-decoration: underline;
+}
+/* Last Hero Section */
+
+/* First Product Adultcow Section */
+main section.adultcow-section-product {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.adultcow-section-product div.adultcow-title {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+main section.adultcow-section-product div.adultcow-title div.adultcow-icon {
+  display: none;
+}
+
+main section.adultcow-section-product div.adultcow-title div.adultcow-description {
+  width: 100%;
+  height: auto;
+}
+
+main section.adultcow-section-product div.adultcow-title div.adultcow-description h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.adultcow-section-product div.adultcow-title div.adultcow-description p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+  margin: 10px 0;
+}
+
+main section.adultcow-section-product div.adultcow-card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card,
+main section.adultcow-section-product div.adultcow-card div.po-card,
+main section.adultcow-section-product div.adultcow-card div.simental-card,
+main section.adultcow-section-product div.adultcow-card div.bali-card {
+  width: 100%;
+  height: auto;
+  border-radius: 23px;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: var(--box-shadow-medium);
+  transition: all 0.3s ease;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card:hover,
+main section.adultcow-section-product div.adultcow-card div.po-card:hover,
+main section.adultcow-section-product div.adultcow-card div.simental-card:hover,
+main section.adultcow-section-product div.adultcow-card div.bali-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--box-shadow-large);
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-img,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-img,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-img,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-img {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-img img,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-img img,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-img img,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-description,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description {
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description h4,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-description h4,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description h4,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  padding: 10px 0;
+  box-sizing: border-box;
+  color: var(--primary-color);
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy,
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-age,
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-price,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-heavy,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-age,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-price,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-heavy,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-age,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-price,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-heavy,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-age,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-price {
+  display: flex;
+  justify-content: space-between;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-age p,
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-price p,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-heavy p,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-age p,
+main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-price p,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-heavy p,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-age p,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-price p,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-heavy p,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-age p,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-price p {
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.6;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button,
+main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button {
+  width: 100%;
+  height: 40px;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button button#adult-button,
+main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button button#adult-button,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button button#adult-button,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button button#adult-button {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  border: var(--border-solid-medium-light);
+  border-radius: var(--border-radius-large);
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button button#adult-button:hover,
+main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button button#adult-button:hover,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button button#adult-button:hover,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button button#adult-button:hover {
+  background-color: var(--accent-color-dark);
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button button#adult-button a,
+main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button button#adult-button a,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button button#adult-button a,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button button#adult-button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button button#adult-button svg,
+main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button button#adult-button svg,
+main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button button#adult-button svg,
+main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button button#adult-button svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--accent-color-light);
+}
+/* Last Product Adultcow Section */
+
+/* First Product Calfcow Section */
+main section.calfcow-section-product {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.calfcow-section-product div.calfcow-title {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+main section.calfcow-section-product div.calfcow-title div.calfcow-icon {
+  display: none;
+}
+
+main section.calfcow-section-product div.calfcow-title div.calfcow-description {
+  width: 100%;
+  height: auto;
+}
+
+main section.calfcow-section-product div.calfcow-title div.calfcow-description h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.calfcow-section-product div.calfcow-title div.calfcow-description p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+  margin: 10px 0;
+}
+
+main section.calfcow-section-product div.calfcow-card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card,
+main section.calfcow-section-product div.calfcow-card div.po-card,
+main section.calfcow-section-product div.calfcow-card div.simental-card,
+main section.calfcow-section-product div.calfcow-card div.bali-card {
+  width: 100%;
+  height: auto;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 23px;
+  box-shadow: var(--box-shadow-medium);
+  transition: all 0.3s ease;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card:hover,
+main section.calfcow-section-product div.calfcow-card div.po-card:hover,
+main section.calfcow-section-product div.calfcow-card div.simental-card:hover,
+main section.calfcow-section-product div.calfcow-card div.bali-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--box-shadow-large);
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-img,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-img,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-img,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-img {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-img img,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-img img,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-img img,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-description,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description {
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description h4,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-description h4,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description h4,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  padding: 10px 0;
+  box-sizing: border-box;
+  color: var(--primary-color);
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-heavy,
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-age,
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-price,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-heavy,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-age,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-price,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-heavy,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-age,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-price,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-heavy,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-age,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-price {
+  display: flex;
+  justify-content: space-between;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-age p,
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-price p,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-heavy p,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-age p,
+main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-price p,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-heavy p,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-age p,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-price p,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-heavy p,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-age p,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-price p {
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.6;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button,
+main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button {
+  width: 100%;
+  height: 40px;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button button#calf-button,
+main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button button#calf-button,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button button#calf-button,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button button#calf-button {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  border: var(--border-solid-medium-light);
+  border-radius: var(--border-radius-large);
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button button#calf-button:hover,
+main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button button#calf-button:hover,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button button#calf-button:hover,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button button#calf-button:hover {
+  background-color: var(--accent-color-dark);
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button button#calf-button a,
+main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button button#calf-button a,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button button#calf-button a,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button button#calf-button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button button#calf-button svg,
+main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button button#calf-button svg,
+main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button button#calf-button svg,
+main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button button#calf-button svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--accent-color-light);
+}
+/* Last Product Calfcow Section */
+
+/* First Product Feed Section */
+main section.feed-section-product {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.feed-section-product div.feed-title {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+main section.feed-section-product div.feed-title div.feed-icon {
+  display: none;
+}
+
+main section.feed-section-product div.feed-title div.feed-description {
+  width: 100%;
+  height: auto;
+}
+
+main section.feed-section-product div.feed-title div.feed-description h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.feed-section-product div.feed-title div.feed-description p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+  margin: 10px 0;
+}
+
+main section.feed-section-product div.feed-card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+main section.feed-section-product div.feed-card div.corn-card,
+main section.feed-section-product div.feed-card div.silase-card,
+main section.feed-section-product div.feed-card div.bran-card {
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 10px;
+  border-radius: 23px;
+  box-shadow: var(--box-shadow-medium);
+  transition: all 0.3s ease;
+}
+
+main section.feed-section-product div.feed-card div.corn-card:hover,
+main section.feed-section-product div.feed-card div.silase-card:hover,
+main section.feed-section-product div.feed-card div.bran-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--box-shadow-large);
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.corn-img,
+main section.feed-section-product div.feed-card div.silase-card div.silase-img,
+main section.feed-section-product div.feed-card div.bran-card div.bran-img {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.corn-img img,
+main section.feed-section-product div.feed-card div.silase-card div.silase-img img,
+main section.feed-section-product div.feed-card div.bran-card div.bran-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.corn-description,
+main section.feed-section-product div.feed-card div.silase-card div.silase-description,
+main section.feed-section-product div.feed-card div.bran-card div.bran-description {
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.corn-description h4,
+main section.feed-section-product div.feed-card div.silase-card div.silase-description h4,
+main section.feed-section-product div.feed-card div.bran-card div.bran-description h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  padding: 10px 0;
+  box-sizing: border-box;
+  color: var(--primary-color);
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.corn-description div.corn-heavy,
+main section.feed-section-product div.feed-card div.corn-card div.corn-description div.corn-price,
+main section.feed-section-product div.feed-card div.silase-card div.silase-description div.silase-heavy,
+main section.feed-section-product div.feed-card div.silase-card div.silase-description div.silase-price,
+main section.feed-section-product div.feed-card div.bran-card div.bran-description div.bran-heavy,
+main section.feed-section-product div.feed-card div.bran-card div.bran-description div.bran-price {
+  display: flex;
+  justify-content: space-between;
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.corn-description div.corn-heavy p,
+main section.feed-section-product div.feed-card div.corn-card div.corn-description div.corn-price p,
+main section.feed-section-product div.feed-card div.silase-card div.silase-description div.silase-heavy p,
+main section.feed-section-product div.feed-card div.silase-card div.silase-description div.silase-price p,
+main section.feed-section-product div.feed-card div.bran-card div.bran-description div.bran-heavy p,
+main section.feed-section-product div.feed-card div.bran-card div.bran-description div.bran-price p {
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.6;
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.feed-button,
+main section.feed-section-product div.feed-card div.silase-card div.feed-button,
+main section.feed-section-product div.feed-card div.bran-card div.feed-button {
+  width: 100%;
+  height: 40px;
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.feed-button button#feed-button,
+main section.feed-section-product div.feed-card div.silase-card div.feed-button button#feed-button,
+main section.feed-section-product div.feed-card div.bran-card div.feed-button button#feed-button {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  border: var(--border-solid-medium-light);
+  border-radius: var(--border-radius-large);
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.feed-button button#feed-button:hover,
+main section.feed-section-product div.feed-card div.silase-card div.feed-button button#feed-button:hover,
+main section.feed-section-product div.feed-card div.bran-card div.feed-button button#feed-button:hover {
+  background-color: var(--accent-color-dark);
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.feed-button button#feed-button a,
+main section.feed-section-product div.feed-card div.silase-card div.feed-button button#feed-button a,
+main section.feed-section-product div.feed-card div.bran-card div.feed-button button#feed-button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+main section.feed-section-product div.feed-card div.corn-card div.feed-button button#feed-button svg,
+main section.feed-section-product div.feed-card div.silase-card div.feed-button button#feed-button svg,
+main section.feed-section-product div.feed-card div.bran-card div.feed-button button#feed-button svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--accent-color-light);
+}
+/* Last Product Feed Section */
+
+/* First Product Unit Section */
+main section.unit-section-product {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.unit-section-product div.unit-title {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+main section.unit-section-product div.unit-title div.unit-icon {
+  display: none;
+}
+
+main section.unit-section-product div.unit-title div.unit-description {
+  width: 100%;
+  height: auto;
+}
+
+main section.unit-section-product div.unit-title div.unit-description h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.unit-section-product div.unit-title div.unit-description p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+  margin: 10px 0;
+}
+
+main section.unit-section-product div.unit-card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+main section.unit-section-product div.unit-card div.l300-card,
+main section.unit-section-product div.unit-card div.canter-card,
+main section.unit-section-product div.unit-card div.hino-card {
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 10px;
+  border-radius: 23px;
+  box-shadow: var(--box-shadow-medium);
+  transition: all 0.3s ease;
+}
+
+main section.unit-section-product div.unit-card div.l300-card:hover,
+main section.unit-section-product div.unit-card div.canter-card:hover,
+main section.unit-section-product div.unit-card div.hino-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--box-shadow-large);
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.l300-img,
+main section.unit-section-product div.unit-card div.canter-card div.canter-img,
+main section.unit-section-product div.unit-card div.hino-card div.hino-img {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.l300-img img,
+main section.unit-section-product div.unit-card div.canter-card div.canter-img img,
+main section.unit-section-product div.unit-card div.hino-card div.hino-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.l300-description,
+main section.unit-section-product div.unit-card div.canter-card div.canter-description,
+main section.unit-section-product div.unit-card div.hino-card div.hino-description {
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.l300-description h4,
+main section.unit-section-product div.unit-card div.canter-card div.canter-description h4,
+main section.unit-section-product div.unit-card div.hino-card div.hino-description h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  padding: 10px 0;
+  box-sizing: border-box;
+  color: var(--primary-color);
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.l300-description div.l300-capacity,
+main section.unit-section-product div.unit-card div.l300-card div.l300-description div.l300-price,
+main section.unit-section-product div.unit-card div.canter-card div.canter-description div.canter-capacity,
+main section.unit-section-product div.unit-card div.canter-card div.canter-description div.canter-price,
+main section.unit-section-product div.unit-card div.hino-card div.hino-description div.hino-capacity,
+main section.unit-section-product div.unit-card div.hino-card div.hino-description div.hino-price {
+  display: flex;
+  justify-content: space-between;
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.l300-description div.l300-capacity p,
+main section.unit-section-product div.unit-card div.l300-card div.l300-description div.l300-price p,
+main section.unit-section-product div.unit-card div.canter-card div.canter-description div.canter-capacity p,
+main section.unit-section-product div.unit-card div.canter-card div.canter-description div.canter-price p,
+main section.unit-section-product div.unit-card div.hino-card div.hino-description div.hino-capacity p,
+main section.unit-section-product div.unit-card div.hino-card div.hino-description div.hino-price p {
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.6;
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.unit-button,
+main section.unit-section-product div.unit-card div.canter-card div.unit-button,
+main section.unit-section-product div.unit-card div.hino-card div.unit-button {
+  width: 100%;
+  height: 40px;
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.unit-button button#unit-button,
+main section.unit-section-product div.unit-card div.canter-card div.unit-button button#unit-button,
+main section.unit-section-product div.unit-card div.hino-card div.unit-button button#unit-button {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  border: var(--border-solid-medium-light);
+  border-radius: var(--border-radius-large);
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.unit-button button#unit-button:hover,
+main section.unit-section-product div.unit-card div.canter-card div.unit-button button#unit-button:hover,
+main section.unit-section-product div.unit-card div.hino-card div.unit-button button#unit-button:hover {
+  background-color: var(--accent-color-dark);
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.unit-button button#unit-button a,
+main section.unit-section-product div.unit-card div.canter-card div.unit-button button#unit-button a,
+main section.unit-section-product div.unit-card div.hino-card div.unit-button button#unit-button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+main section.unit-section-product div.unit-card div.l300-card div.unit-button button#unit-button svg,
+main section.unit-section-product div.unit-card div.canter-card div.unit-button button#unit-button svg,
+main section.unit-section-product div.unit-card div.hino-card div.unit-button button#unit-button svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--accent-color-light);
+}
+/* Last Product Unit Section */
+/* Last Product Page Styles */
+
+/* First Gallery Page Styles */
+/* First Hero Section */
+main section.hero-section-gallery {
+  max-width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 0 20px;
+  background-image: url(/images/gallery/hero-gallery/gallery-hero.png);
+  background-size: cover;
+  background-position: center;
+}
+
+main section.hero-section-gallery div.main-hero {
+  width: 90%;
+  height: auto;
+  color: var(--text-color-light);
+}
+
+main section.hero-section-gallery div.main-hero div.hero-title {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: var(--border-radius-large);
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+main section.hero-section-gallery div.main-hero div.hero-title h1 {
+  font-size: var(--heading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin: 20px 0;
+}
+
+main section.hero-section-gallery div.main-hero div.hero-title p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+}
+
+main section.hero-section-gallery div.main-hero div.hero-title p a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+main section.hero-section-gallery div.main-hero div.hero-title p a:hover {
+  text-decoration: underline;
+}
+/* Last Hero Section */
+
+/* First Gallery Activities Section */
+main section.activities-section-gallery {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.activities-section-gallery div.activities-header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+main section.activities-section-gallery div.activities-header div.activities-icon {
+  width: 50px;
+  height: auto;
+}
+
+main section.activities-section-gallery div.activities-header div.activities-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.activities-section-gallery div.activities-header div.activities-title {
+  width: 100%;
+  height: auto;
+}
+
+main section.activities-section-gallery div.activities-header div.activities-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.activities-section-gallery div.activities-img {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  gap: 4px;
+}
+
+main section.activities-section-gallery div.activities-img div.main-img {
+  width: 100%;
+  height: 500px;
+}
+
+main section.activities-section-gallery div.activities-img div.main-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main section.activities-section-gallery div.activities-img div.main-img img:hover {
+  transform: scale(0.98);
+}
+
+main section.activities-section-gallery div.activities-img div.support-img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.activities-section-gallery div.activities-img div.support-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main section.activities-section-gallery div.activities-img div.support-img img:hover {
+  transform: scale(0.98);
+}
+/* Last Gallery Activities Section */
+
+/* First Gallery Facilities Section */
+main section.facilities-section-gallery {
+  max-width: 100vw;
+  height: auto;
+  padding: 0 20px;
+}
+
+main section.facilities-section-gallery div.facilities-header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+main section.facilities-section-gallery div.facilities-header div.facilities-icon {
+  width: 50px;
+  height: auto;
+}
+
+main section.facilities-section-gallery div.facilities-header div.facilities-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.facilities-section-gallery div.facilities-header div.facilities-title {
+  width: 100%;
+  height: auto;
+}
+
+main section.facilities-section-gallery div.facilities-header div.facilities-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.facilities-section-gallery div.facilities-img {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  gap: 4px;
+}
+
+main section.facilities-section-gallery div.facilities-img div.main-img {
+  width: 100%;
+  height: 500px;
+}
+
+main section.facilities-section-gallery div.facilities-img div.main-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main section.facilities-section-gallery div.facilities-img div.main-img img:hover {
+  transform: scale(0.98);
+}
+
+main section.facilities-section-gallery div.facilities-img div.support-img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.facilities-section-gallery div.facilities-img div.support-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main section.facilities-section-gallery div.facilities-img div.support-img img:hover {
+  transform: scale(0.98);
+}
+/* Last Gallery Facilities Section */
+
+/* First Gallery Livestock Section */
+main section.livestock-section-gallery {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.livestock-section-gallery div.livestock-header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+main section.livestock-section-gallery div.livestock-header div.livestock-icon {
+  width: 50px;
+  height: auto;
+}
+
+main section.livestock-section-gallery div.livestock-header div.livestock-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.livestock-section-gallery div.livestock-header div.livestock-title {
+  width: 100%;
+  height: auto;
+}
+
+main section.livestock-section-gallery div.livestock-header div.livestock-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.livestock-section-gallery div.livestock-img {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  gap: 4px;
+}
+
+main section.livestock-section-gallery div.livestock-img div.main-img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.livestock-section-gallery div.livestock-img div.main-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main section.livestock-section-gallery div.livestock-img div.main-img img:hover {
+  transform: scale(0.98);
+}
+
+main section.livestock-section-gallery div.livestock-img div.support-img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.livestock-section-gallery div.livestock-img div.support-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main section.livestock-section-gallery div.livestock-img div.support-img img:hover {
+  transform: scale(0.98);
+}
+/* Last Gallery Livestock Section */
+
+/* First Gallery Feed Section */
+main section.feed-section-gallery {
+  max-width: 100vw;
+  height: auto;
+  padding: 0 20px;
+  margin-bottom: 60px;
+}
+
+main section.feed-section-gallery div.feed-header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+main section.feed-section-gallery div.feed-header div.feed-icon {
+  width: 50px;
+  height: auto;
+}
+
+main section.feed-section-gallery div.feed-header div.feed-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main section.feed-section-gallery div.feed-header div.feed-title {
+  width: 100%;
+  height: auto;
+}
+
+main section.feed-section-gallery div.feed-header div.feed-title h1 {
+  font-size: var(--subheading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+main section.feed-section-gallery div.feed-img {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  gap: 4px;
+}
+
+main section.feed-section-gallery div.feed-img div.main-img {
+  width: 100%;
+  height: 500px;
+}
+
+main section.feed-section-gallery div.feed-img div.main-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main section.feed-section-gallery div.feed-img div.main-img img:hover {
+  transform: scale(0.98);
+}
+
+main section.feed-section-gallery div.feed-img div.support-img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.feed-section-gallery div.feed-img div.support-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main section.feed-section-gallery div.feed-img div.support-img img:hover {
+  transform: scale(0.98);
+}
+/* Last Gallery Feed Section */
+/* Last Gallery Page Styles */
+
+/* First Contact Page Styles */
+/* First Hero Section */
+main section.hero-section-contact {
+  max-width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 0 20px;
+  background-image: url(/images/contact/hero-contact/contact-hero.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+main section.hero-section-contact div.main-hero {
+  width: 90%;
+  height: auto;
+  color: var(--text-color-light);
+}
+
+main section.hero-section-contact div.main-hero div.hero-title {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: var(--border-radius-large);
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+main section.hero-section-contact div.main-hero div.hero-title h1 {
+  font-size: var(--heading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin: 20px 0;
+}
+
+main section.hero-section-contact div.main-hero div.hero-title p {
+  font-size: var(--paragraph-mobile-480px);
+  line-height: 1.4;
+}
+
+main section.hero-section-contact div.main-hero div.hero-title p a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+main section.hero-section-contact div.main-hero div.hero-title p a:hover {
+  text-decoration: underline;
+}
+/* Last Hero Section */
+
+/* First Branding Section */
+main section.branding-section-contact {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+}
+
+main section.branding-section-contact div.branding-card {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+main section.branding-section-contact div.branding-card div.phone-card,
+main section.branding-section-contact div.branding-card div.gmail-card,
+main section.branding-section-contact div.branding-card div.location-card,
+main section.branding-section-contact div.branding-card div.operational-card {
+  width: 80%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--secondary-color);
+  box-shadow: var(--box-shadow-medium);
+  border-radius: var(--border-radius-large);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  padding: 0 20px;
+}
+
+main section.branding-section-contact div.branding-card div.phone-card:hover,
+main section.branding-section-contact div.branding-card div.gmail-card:hover,
+main section.branding-section-contact div.branding-card div.location-card:hover,
+main section.branding-section-contact div.branding-card div.operational-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--box-shadow-large);
+}
+
+main section.branding-section-contact div.branding-card div.phone-card div.phone-icon,
+main section.branding-section-contact div.branding-card div.gmail-card div.gmail-icon,
+main section.branding-section-contact div.branding-card div.location-card div.location-icon,
+main section.branding-section-contact div.branding-card div.operational-card div.operational-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--border-radius-xlarge);
+  overflow: hidden;
+}
+
+main section.branding-section-contact div.branding-card div.phone-card div.phone-icon img,
+main section.branding-section-contact div.branding-card div.gmail-card div.gmail-icon img,
+main section.branding-section-contact div.branding-card div.location-card div.location-icon img,
+main section.branding-section-contact div.branding-card div.operational-card div.operational-icon img {
+  width: 100%;
+  height: 100%;
+}
+
+main section.branding-section-contact div.branding-card div.phone-card div.phone-desc h4,
+main section.branding-section-contact div.branding-card div.gmail-card div.gmail-desc h4,
+main section.branding-section-contact div.branding-card div.location-card div.location-desc h4,
+main section.branding-section-contact div.branding-card div.operational-card div.operational-desc h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 6px;
+}
+
+main section.branding-section-contact div.branding-card div.phone-card div.phone-desc p,
+main section.branding-section-contact div.branding-card div.gmail-card div.gmail-desc p,
+main section.branding-section-contact div.branding-card div.location-card div.location-desc p,
+main section.branding-section-contact div.branding-card div.operational-card div.operational-desc p {
+  font-size: var(--paragraph-mobile-480px);
+}
+/* Last Branding Section */
+
+/* First Form Section */
+main section.form-section-contact {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 20px;
+  background-color: var(--section-color-2);
+}
+
+main section.form-section-contact div.form-contact {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+main section.form-section-contact div.form-contact div.form-input {
+  width: 100%;
+}
+
+main section.form-section-contact div.form-contact div.form-input div.form-title {
+  width: 100%;
+  height: auto;
+}
+
+main section.form-section-contact div.form-contact div.form-input div.form-title h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+main section.form-section-contact div.form-contact div.form-input div.form-title p {
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-normal);
+  margin-bottom: 40px;
+}
+
+main section.form-section-contact div.form-contact div.form-input form div.input-contact {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+main section.form-section-contact div.form-contact div.form-input form div.input-contact input {
+  width: 100%;
+  resize: vertical;
+  padding: 10px;
+  box-sizing: border-box;
+  border: var(--border-solid-medium-dark);
+  border-radius: var(--border-radius-large);
+}
+
+main section.form-section-contact div.form-contact div.form-input form div.input-email {
+  width: 100%;
+  margin: 20px 0;
+}
+
+main section.form-section-contact div.form-contact div.form-input form div.input-email input {
+  width: 100%;
+  resize: vertical;
+  padding: 10px;
+  box-sizing: border-box;
+  border: var(--border-solid-medium-dark);
+  border-radius: var(--border-radius-large);
+}
+
+main section.form-section-contact div.form-contact div.form-input form div.text-area {
+  width: 100%;
+  margin: 20px 0;
+}
+
+main section.form-section-contact div.form-contact div.form-input form div.text-area textarea {
+  width: 100%;
+  min-height: 150px;
+  resize: vertical;
+  padding: 10px;
+  box-sizing: border-box;
+  border: var(--border-solid-medium-dark);
+  border-radius: var(--border-radius-large);
+}
+
+main section.form-section-contact div.maps-location {
+  width: 100%;
+  height: auto;
+}
+
+main section.form-section-contact div.maps-location div.maps-title h4 {
+  font-size: var(--headline-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+main section.form-section-contact div.maps-location div.maps-title p {
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+main section.form-section-contact div.maps-location iframe {
+  width: 100%;
+  height: 360px;
+}
+
+main section.form-section-contact div.form-input div.form-button {
+  width: 100%;
+  height: 45px;
+  border-radius: var(--border-radius-large);
+  overflow: hidden;
+}
+
+main section.form-section-contact div.form-input div.form-button button {
+  width: 100%;
+  height: 100%;
+  border: none;
+  cursor: pointer;
+  background-color: var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+main section.form-section-contact div.form-input div.form-button button:hover {
+  background-color: var(--accent-color-dark);
+}
+
+main section.form-section-contact div.form-input div.form-button button a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--accent-color-light);
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+}
+/* Last Form Section */
+/* Last Contact Page Styles */
+
+/* First Footer Styles */
+footer.footer {
+  max-width: 100vw;
+  height: auto;
+  padding: 60px 30px 20px;
+  background-color: var(--primary-color);
+}
+
+footer.footer div.main-footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+footer.footer div.main-footer div.footer-brand {
+  width: 100%;
+}
+
+footer.footer div.main-footer div.footer-brand div.brand-title h1 {
+  font-size: var(--heading-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-color-light);
+}
+
+footer.footer div.main-footer div.footer-brand div.brand-title p {
+  font-size: var(--paragraph-mobile-480px);
+  color: var(--text-color-light);
+  margin: 20px 0;
+}
+
+footer.footer div.main-footer div.footer-brand div.brand-sosmed {
+  width: 50%;
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+footer.footer div.main-footer div.footer-brand div.brand-sosmed svg {
+  width: 25px;
+  height: 25px;
+  fill: var(--accent-color-light);
+  cursor: pointer;
+}
+
+footer.footer div.main-footer div.footer-menu {
+  width: 100%;
+  display: flex;
+  gap: 40px;
+}
+
+footer.footer div.main-footer div.footer-menu div.footer-nav h4,
+footer.footer div.main-footer div.footer-menu div.footer-service h4 {
+  font-size: var(--paragraph-mobile-480px);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-color-light);
+  margin-bottom: 20px;
+}
+
+footer.footer div.main-footer div.footer-menu div.footer-nav ul li,
+footer.footer div.main-footer div.footer-menu div.footer-service ul li {
+  margin: 10px 0;
+}
+
+footer.footer div.main-footer div.footer-menu div.footer-nav ul li a,
+footer.footer div.main-footer div.footer-menu div.footer-service ul li a {
+  font-size: var(--paragraph-mobile-480px);
+  color: var(--text-color-light);
+  text-decoration: none;
+}
+
+footer.footer div.main-footer div.footer-menu div.footer-nav ul li a:hover,
+footer.footer div.main-footer div.footer-menu div.footer-service ul li a:hover {
+  text-decoration: underline;
+}
+
+footer.footer div.main-footer div.footer-menu div.footer-nav ul li a#link-active,
+footer.footer div.main-footer div.footer-menu div.footer-service ul li a#link-active {
+  text-decoration: underline;
+}
+
+footer.footer div.main-footer div.footer-address {
+  width: 100%;
+}
+
+footer.footer div.main-footer div.footer-address div.address-farm,
+footer.footer div.main-footer div.footer-address div.address-phone,
+footer.footer div.main-footer div.footer-address div.address-web,
+footer.footer div.main-footer div.footer-address div.work-time {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+footer.footer div.main-footer div.footer-address div.address-farm div.icon img,
+footer.footer div.main-footer div.footer-address div.address-phone div.icon img,
+footer.footer div.main-footer div.footer-address div.address-web div.icon img,
+footer.footer div.main-footer div.footer-address div.work-time div.icon img {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--border-radius-xlarge);
+}
+
+footer.footer div.main-footer div.footer-address div.address-farm div.title,
+footer.footer div.main-footer div.footer-address div.address-phone div.title,
+footer.footer div.main-footer div.footer-address div.address-web div.title,
+footer.footer div.main-footer div.footer-address div.work-time div.title {
+  font-size: var(--paragraph-mobile-480px);
+  color: var(--text-color-light);
+}
+
+footer.footer div.copy-right {
+  width: 100%;
+  height: auto;
+  margin-top: 60px;
+}
+
+footer.footer div.copy-right h4 {
+  font-size: var(--paragraph-mobile-480px);
+  text-align: center;
+  color: var(--text-color-light);
+}
+/* Last Footer Styles */
+
+/* Responsive Breakpoint Styles */
+@media screen and (min-width: 768px) {
+  /* First Header Styles */
+  header.header {
+    height: 70px;
+  }
+
+  header.header div.main-header div.header-logo {
+    width: auto;
+    height: 70px;
+  }
+  /* Last Header Styles */
+
+  /* First Home Page Styles */
+  /* First Hero Section */
+  main section.hero-section-home {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-home div.main-hero {
+    width: 60%;
+  }
+
+  main section.hero-section-home div.main-hero div.hero-title h1 {
+    font-size: var(--heading-tablet-768px);
+    margin-bottom: 10px;
+  }
+
+  main section.hero-section-home div.main-hero div.hero-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.hero-section-home div.main-hero div.hero-button button#contact-button {
+    height: 40px;
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.hero-section-home div.main-hero div.hero-button button#products-button {
+    height: 40px;
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Hero Section */
+
+  /* First Branding Section */
+  main section.branding-section-home div.branding-card {
+    justify-content: center;
+    gap: 40px;
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card,
+  main section.branding-section-home div.branding-card div.population-card,
+  main section.branding-section-home div.branding-card div.client-card,
+  main section.branding-section-home div.branding-card div.quality-card {
+    width: 40%;
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card div.experience-desc h4,
+  main section.branding-section-home div.branding-card div.population-card div.population-desc h4,
+  main section.branding-section-home div.branding-card div.client-card div.client-desc h4,
+  main section.branding-section-home div.branding-card div.quality-card div.quality-desc h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card div.experience-desc p,
+  main section.branding-section-home div.branding-card div.population-card div.population-desc p,
+  main section.branding-section-home div.branding-card div.client-card div.client-desc p,
+  main section.branding-section-home div.branding-card div.quality-card div.quality-desc p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Branding Section */
+
+  /* First About Section */
+  main section.about-section-home div.main-about div.about-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.about-section-home div.main-about div.about-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.about-section-home div.main-about div.about-title div.vm-card {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0;
+    padding-top: 20px;
+  }
+
+  main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-description h4,
+  main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-description h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-description p,
+  main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-description p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last About Section */
+
+  /* First System Section */
+  main section.system-section div.system-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.system-section-home div.system-card div.health-card,
+  main section.system-section-home div.system-card div.cage-card,
+  main section.system-section-home div.system-card div.envoirement-card,
+  main section.system-section-home div.system-card div.delivery-card {
+    width: 45%;
+  }
+
+  main section.system-section div.system-card div.health-card div.health-desc h4,
+  main section.system-section div.system-card div.cage-card div.cage-desc h4,
+  main section.system-section div.system-card div.envoirement-card div.envoirement-desc h4,
+  main section.system-section div.system-card div.delivery-card div.delivery-desc h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.system-section div.system-card div.health-card div.health-desc ul li p,
+  main section.system-section div.system-card div.cage-card div.cage-desc ul li p,
+  main section.system-section div.system-card div.envoirement-card div.envoirement-desc ul li p,
+  main section.system-section div.system-card div.delivery-card div.delivery-desc ul li p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last System Section */
+
+  /* First Product Section */
+  main section.adultcow-section-home div.adultcow-title div.adultcow-icon {
+    width: 150px;
+    height: auto;
+  }
+
+  main section.adultcow-section-home div.adultcow-title div.adultcow-description h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.adultcow-section-home div.adultcow-title div.adultcow-description p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card,
+  main section.adultcow-section-home div.adultcow-card div.po-card,
+  main section.adultcow-section-home div.adultcow-card div.simental-card,
+  main section.adultcow-section-home div.adultcow-card div.bali-card {
+    width: 45%;
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description h4,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description h4,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description h4,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-age p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-price p,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-age p,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-price p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button button#adult-button {
+    width: 100%;
+    height: 45px;
+
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Product Section */
+
+  /* First Gallery Section */
+  main section.gallery-section-home div.gallery-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.gallery-section-home div.gallery-card img {
+    width: 29%;
+  }
+  /* Last Gallery Section */
+  /* Last Home Page Styles */
+
+  /* First About Page Styles */
+  /* First Hero Section */
+  main section.hero-section-about {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-about div.main-hero {
+    width: 60%;
+  }
+
+  main section.hero-section-about div.main-hero div.hero-title h1 {
+    font-size: var(--heading-tablet-768px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-about div.main-hero div.hero-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.hero-section-about div.main-hero div.hero-button button#contact-button {
+    height: 40px;
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Hero Section */
+
+  /* First About Section */
+  main section.about-section-about div.main-about div.about-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.about-section-about div.main-about div.about-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last About Section */
+
+  /* First Branding Section */
+  main section.branding-section-about div.branding-card {
+    justify-content: center;
+    gap: 40px;
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card,
+  main section.branding-section-about div.branding-card div.population-card,
+  main section.branding-section-about div.branding-card div.client-card,
+  main section.branding-section-about div.branding-card div.quality-card {
+    width: 40%;
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card div.experience-desc h4,
+  main section.branding-section-about div.branding-card div.population-card div.population-desc h4,
+  main section.branding-section-about div.branding-card div.client-card div.client-desc h4,
+  main section.branding-section-about div.branding-card div.quality-card div.quality-desc h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card div.experience-desc p,
+  main section.branding-section-about div.branding-card div.population-card div.population-desc p,
+  main section.branding-section-about div.branding-card div.client-card div.client-desc p,
+  main section.branding-section-about div.branding-card div.quality-card div.quality-desc p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Branding Section */
+
+  /* First Value Section */
+  main section.value-section-about div.main-value div.core-value div.core-title h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-title p {
+    width: 70%;
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc h4,
+  main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Value Section */
+
+  /* First Team Section */
+  main section.team-section-about div.main-team div.team-title {
+    width: 100%;
+    height: auto;
+  }
+
+  main section.team-section-about div.main-team div.team-title div.team-button {
+    width: 40%;
+    height: 40px;
+  }
+
+  main section.team-section-about div.main-team div.team-title h4 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.team-section-about div.main-team div.team-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.team-section-about div.main-team div.team-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.team-section-about div.main-team div.team-title div.team-button button a {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.team-section-about div.main-team div.team-card {
+    width: 100%;
+    flex-wrap: nowrap;
+  }
+
+  main section.team-section-about div.main-team div.team-card div.health-team div.health-desc h4,
+  main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc h4,
+  main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.team-section-about div.main-team div.team-card div.health-team div.health-desc p,
+  main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc p,
+  main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Team Section */
+  /* Last About Page Styles */
+
+  /* First Product Page Styles */
+  /* First Hero Section */
+  main section.hero-section-product {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-product div.main-hero {
+    width: 60%;
+  }
+
+  main section.hero-section-product div.main-hero div.hero-title h1 {
+    font-size: var(--heading-tablet-768px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-product div.main-hero div.hero-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Hero Section */
+
+  /* First Product Adultcow Section */
+  main section.adultcow-section-product div.adultcow-title div.adultcow-icon {
+    width: 150px;
+    height: auto;
+    display: block;
+  }
+
+  main section.adultcow-section-product div.adultcow-title div.adultcow-icon img {
+    width: 100%;
+    height: auto;
+  }
+
+  main section.adultcow-section-product div.adultcow-title div.adultcow-description h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.adultcow-section-product div.adultcow-title div.adultcow-description p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card,
+  main section.adultcow-section-product div.adultcow-card div.po-card,
+  main section.adultcow-section-product div.adultcow-card div.simental-card,
+  main section.adultcow-section-product div.adultcow-card div.bali-card {
+    width: 45%;
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description h4,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description h4,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description h4,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-age p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-price p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-age p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-price p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button button#adult-button {
+    width: 100%;
+    height: 45px;
+
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Product Adultcow Section */
+
+  /* First Product Calfcow Section */
+  main section.calfcow-section-product div.calfcow-title div.calfcow-icon {
+    width: 150px;
+    height: auto;
+    display: block;
+  }
+
+  main section.calfcow-section-product div.calfcow-title div.calfcow-icon img {
+    width: 100%;
+    height: auto;
+  }
+
+  main section.calfcow-section-product div.calfcow-title div.calfcow-description h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.calfcow-section-product div.calfcow-title div.calfcow-description p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card,
+  main section.calfcow-section-product div.calfcow-card div.po-card,
+  main section.calfcow-section-product div.calfcow-card div.simental-card,
+  main section.calfcow-section-product div.calfcow-card div.bali-card {
+    width: 45%;
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description h4,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description h4,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description h4,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-age p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-price p,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button button#calf-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Product Calfcow Section */
+
+  /* First Product Feed Section */
+  main section.feed-section-product div.feed-title div.feed-icon {
+    width: 150px;
+    height: auto;
+    display: block;
+  }
+
+  main section.feed-section-product div.feed-title div.feed-icon img {
+    width: 100%;
+    height: auto;
+  }
+
+  main section.feed-section-product div.feed-title div.feed-description h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.feed-section-product div.feed-title div.feed-description p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card,
+  main section.feed-section-product div.feed-card div.silase-card,
+  main section.feed-section-product div.feed-card div.bran-card {
+    width: 45%;
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.corn-description h4,
+  main section.feed-section-product div.feed-card div.silase-card div.silase-description h4,
+  main section.feed-section-product div.feed-card div.bran-card div.bran-description h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.feed-description div.corn-heavy p,
+  main section.feed-section-product div.feed-card div.silase-card div.feed-description div.silase-heavy p,
+  main section.feed-section-product div.feed-card div.bran-card div.feed-description div.bran-heavy p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.feed-button,
+  main section.feed-section-product div.feed-card div.silase-card div.feed-button,
+  main section.feed-section-product div.feed-card div.bran-card div.feed-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.feed-button button#feed-button,
+  main section.feed-section-product div.feed-card div.silase-card div.feed-button button#feed-button,
+  main section.feed-section-product div.feed-card div.bran-card div.feed-button button#feed-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Product Feed Section */
+
+  /* First Product Unit Section */
+  main section.unit-section-product div.unit-title div.unit-icon {
+    width: 150px;
+    height: auto;
+    display: block;
+  }
+
+  main section.unit-section-product div.unit-title div.unit-icon img {
+    width: 100%;
+    height: auto;
+  }
+
+  main section.unit-section-product div.unit-title div.unit-description h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.unit-section-product div.unit-title div.unit-description p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card,
+  main section.unit-section-product div.unit-card div.canter-card,
+  main section.unit-section-product div.unit-card div.hino-card {
+    width: 45%;
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.l300-description h4,
+  main section.unit-section-product div.unit-card div.canter-card div.canter-description h4,
+  main section.unit-section-product div.unit-card div.hino-card div.hino-description h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.unit-description div.l300-capacity p,
+  main section.unit-section-product div.unit-card div.canter-card div.unit-description div.canter-capacity p,
+  main section.unit-section-product div.unit-card div.hino-card div.unit-description div.hino-capacity p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.unit-button,
+  main section.unit-section-product div.unit-card div.canter-card div.unit-button,
+  main section.unit-section-product div.unit-card div.hino-card div.unit-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.unit-button button#unit-button,
+  main section.unit-section-product div.unit-card div.canter-card div.unit-button button#unit-button,
+  main section.unit-section-product div.unit-card div.hino-card div.unit-button button#unit-button {
+    width: 100%;
+    height: 45px;
+
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Product Unit Section */
+  /* Last Product Page Styles */
+
+  /* First Gallery Page Styles */
+  /* First Hero Section */
+  main section.hero-section-gallery {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-gallery div.main-hero {
+    width: 60%;
+  }
+
+  main section.hero-section-gallery div.main-hero div.hero-title h1 {
+    font-size: var(--heading-tablet-768px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-gallery div.main-hero div.hero-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Hero Section */
+
+  /* First Gallery Section */
+  main section.activities-section-gallery div.activities-header div.activities-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.facilities-section-gallery div.facilities-header div.facilities-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.livestock-section-gallery div.livestock-header div.livestock-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+
+  main section.feed-section-gallery div.feed-header div.feed-title h1 {
+    font-size: var(--subheading-tablet-768px);
+  }
+  /* Last Gallery Section */
+  /* Last Gallery Page Styles */
+
+  /* First Contact Page Styles */
+  /* First Hero Section */
+  main section.hero-section-contact {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-contact div.main-hero {
+    width: 60%;
+  }
+
+  main section.hero-section-contact div.main-hero div.hero-title h1 {
+    font-size: var(--heading-tablet-768px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-contact div.main-hero div.hero-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Hero Section */
+
+  /* First Branding Section */
+  main section.branding-section-contact div.branding-card {
+    justify-content: center;
+    gap: 40px;
+  }
+
+  main section.branding-section-contact div.branding-card div.phone-card,
+  main section.branding-section-contact div.branding-card div.gmail-card,
+  main section.branding-section-contact div.branding-card div.location-card,
+  main section.branding-section-contact div.branding-card div.operational-card {
+    width: 40%;
+  }
+
+  main section.branding-section-contact div.branding-card div.phone-card div.phone-desc h4,
+  main section.branding-section-contact div.branding-card div.gmail-card div.gmail-desc h4,
+  main section.branding-section-contact div.branding-card div.location-card div.location-desc h4,
+  main section.branding-section-contact div.branding-card div.operational-card div.operational-desc h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.branding-section-contact div.branding-card div.phone-card div.phone-desc p,
+  main section.branding-section-contact div.branding-card div.gmail-card div.gmail-desc p,
+  main section.branding-section-contact div.branding-card div.location-card div.location-desc p,
+  main section.branding-section-contact div.branding-card div.operational-card div.operational-desc p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Branding Section */
+
+  /* First Form Section */
+  main section.form-section-contact div.form-contact div.form-input div.form-title h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.form-section-contact div.form-contact div.form-input div.form-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.form-section-contact div.maps-location div.maps-title h4 {
+    font-size: var(--headline-tablet-768px);
+  }
+
+  main section.form-section-contact div.maps-location div.maps-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  main section.form-section-contact div.form-input div.form-button button a {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Form Section */
+  /* Last Contact Page Styles */
+
+  /* First Footer Styles */
+  footer.footer div.main-footer {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: row;
+    gap: 0;
+    flex-wrap: wrap;
+  }
+
+  footer.footer div.main-footer div.footer-brand {
+    width: 70%;
+    margin-bottom: 40px;
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-title h1 {
+    font-size: var(--heading-tablet-768px);
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-title p {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-sosmed {
+    width: 50%;
+  }
+
+  footer.footer div.main-footer div.footer-menu {
+    width: 50%;
+  }
+
+  footer.footer div.main-footer div.footer-menu div.footer-nav h4,
+  footer.footer div.main-footer div.footer-menu div.footer-service h4 {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  footer.footer div.main-footer div.footer-menu div.footer-nav ul li a,
+  footer.footer div.main-footer div.footer-menu div.footer-service ul li a {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  footer.footer div.main-footer div.footer-address {
+    width: 50%;
+  }
+
+  footer.footer div.main-footer div.footer-address div.address-farm div.title,
+  footer.footer div.main-footer div.footer-address div.address-phone div.title,
+  footer.footer div.main-footer div.footer-address div.address-web div.title,
+  footer.footer div.main-footer div.footer-address div.work-time div.title {
+    font-size: var(--paragraph-tablet-768px);
+  }
+
+  footer.footer div.copy-right h4 {
+    font-size: var(--paragraph-tablet-768px);
+  }
+  /* Last Footer Styles */
+}
+
+@media screen and (min-width: 1024px) {
+  /* First Header Styles */
+  header.header {
+    height: 70px;
+  }
+
+  header.header div.main-header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 30px;
+  }
+
+  header.header div.main-header nav.header-nav {
+    display: block;
+  }
+
+  header.header div.main-header nav.header-nav ul {
+    font-size: var(--paragraph-desktop-1024px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+
+  header.header div.main-header nav.header-nav ul li a {
+    font-weight: var(--font-weight-bold);
+    text-decoration: none;
+    color: var(--primary-color);
+  }
+
+  header.header div.main-header nav.header-nav ul li a:hover {
+    color: var(--text-color-dark);
+    text-decoration: underline;
+    transition: all 0.5s ease;
+  }
+
+  header.header div.main-header nav.header-nav ul li a#link-active {
+    text-decoration: underline;
+    color: var(--text-color-dark);
+  }
+  /* Last Header Styles */
+
+  /* First Home Page Styles */
+  /* First Hero Section */
+  main section.hero-section-home {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-home div.main-hero {
+    width: 50%;
+  }
+
+  main section.hero-section-home div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1024px);
+    margin-bottom: 10px;
+  }
+
+  main section.hero-section-home div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.hero-section-home div.main-hero div.hero-button button#contact-button {
+    height: 45px;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.hero-section-home div.main-hero div.hero-button button#products-button {
+    height: 45px;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Hero Section */
+
+  /* First Branding Section */
+  main section.branding-section-home div.branding-card {
+    gap: 40px;
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card,
+  main section.branding-section-home div.branding-card div.population-card,
+  main section.branding-section-home div.branding-card div.client-card,
+  main section.branding-section-home div.branding-card div.quality-card {
+    width: 28%;
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card div.experience-desc h4,
+  main section.branding-section-home div.branding-card div.population-card div.population-desc h4,
+  main section.branding-section-home div.branding-card div.client-card div.client-desc h4,
+  main section.branding-section-home div.branding-card div.quality-card div.quality-desc h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card div.experience-desc p,
+  main section.branding-section-home div.branding-card div.population-card div.population-desc p,
+  main section.branding-section-home div.branding-card div.client-card div.client-desc p,
+  main section.branding-section-home div.branding-card div.quality-card div.quality-desc p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Branding Section */
+
+  /* First About Section */
+  main section.about-section-home div.main-about {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+
+  main section.about-section-home div.main-about div.about-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--border-radius-large);
+    border: var(--border-solid-medium-dark);
+    box-sizing: border-box;
+  }
+
+  main section.about-section-home div.main-about div.about-title {
+    width: 100%;
+    height: auto;
+  }
+
+  main section.about-section-home div.main-about div.about-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.about-section-home div.main-about div.about-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-description h4,
+  main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-description h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-description p,
+  main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last About Section */
+
+  /* First System Section */
+  main section.system-section-home div.system-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.system-section-home div.system-card div.health-card,
+  main section.system-section-home div.system-card div.cage-card,
+  main section.system-section-home div.system-card div.envoirement-card,
+  main section.system-section-home div.system-card div.delivery-card {
+    width: 30%;
+  }
+
+  main section.system-section-home div.system-card div.health-card div.health-desc h4,
+  main section.system-section-home div.system-card div.cage-card div.cage-desc h4,
+  main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc h4,
+  main section.system-section-home div.system-card div.delivery-card div.delivery-desc h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.system-section-home div.system-card div.health-card div.health-desc ul li p,
+  main section.system-section-home div.system-card div.cage-card div.cage-desc ul li p,
+  main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc ul li p,
+  main section.system-section-home div.system-card div.delivery-card div.delivery-desc ul li p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last System Section */
+
+  /* First Product Section */
+  main section.adultcow-section-home div.adultcow-title div.adultcow-icon {
+    width: 200px;
+    height: auto;
+  }
+
+  main section.adultcow-section-home div.adultcow-title div.adultcow-description h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.adultcow-section-home div.adultcow-title div.adultcow-description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card {
+    gap: 30px;
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card,
+  main section.adultcow-section-home div.adultcow-card div.po-card,
+  main section.adultcow-section-home div.adultcow-card div.simental-card,
+  main section.adultcow-section-home div.adultcow-card div.bali-card {
+    width: 31%;
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description h4,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description h4,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description h4,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-age p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-price p,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-age p,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-price p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button button#adult-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Product Section */
+
+  /* First Gallery Section */
+  main section.gallery-section-home div.gallery-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.gallery-section-home div.gallery-card img {
+    width: 21%;
+  }
+  /* Last Gallery Section */
+  /* Last Home Page Styles */
+
+  /* First About Page Styles */
+  /* First Hero Section */
+  main section.hero-section-about {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-about div.main-hero {
+    width: 50%;
+  }
+
+  main section.hero-section-about div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1024px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-about div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.hero-section-about div.main-hero div.hero-button button#contact-button {
+    height: 45px;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Hero Section */
+
+  /* First About Section */
+  main section.about-section-about div.main-about {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+
+  main section.about-section-about div.main-about div.about-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--border-radius-large);
+    border: var(--border-solid-medium-dark);
+    box-sizing: border-box;
+  }
+
+  main section.about-section-about div.main-about div.about-title {
+    width: 100%;
+    height: auto;
+  }
+
+  main section.about-section-about div.main-about div.about-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.about-section-about div.main-about div.about-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last About Section */
+
+  /* First Branding Section */
+  main section.branding-section-about div.branding-card {
+    gap: 40px;
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card,
+  main section.branding-section-about div.branding-card div.population-card,
+  main section.branding-section-about div.branding-card div.client-card,
+  main section.branding-section-about div.branding-card div.quality-card {
+    width: 25%;
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card div.experience-desc h4,
+  main section.branding-section-about div.branding-card div.population-card div.population-desc h4,
+  main section.branding-section-about div.branding-card div.client-card div.client-desc h4,
+  main section.branding-section-about div.branding-card div.quality-card div.quality-desc h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card div.experience-desc p,
+  main section.branding-section-about div.branding-card div.population-card div.population-desc p,
+  main section.branding-section-about div.branding-card div.client-card div.client-desc p,
+  main section.branding-section-about div.branding-card div.quality-card div.quality-desc p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Branding Section */
+
+  /* First Value Section */
+  main section.value-section-about div.main-value div.core-value div.core-title h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-title p {
+    width: 50%;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-icon {
+    flex-wrap: nowrap;
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.visi,
+  main section.value-section-about div.main-value div.visi-misi div.misi {
+    width: 50%;
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc h4,
+  main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Value Section */
+
+  /* First Team Section */
+  main section.team-section-about div.main-team div.team-title {
+    width: 100%;
+    height: auto;
+  }
+
+  main section.team-section-about div.main-team div.team-title div.team-button {
+    width: 30%;
+    height: 45px;
+  }
+
+  main section.team-section-about div.main-team div.team-title h4 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.team-section-about div.main-team div.team-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.team-section-about div.main-team div.team-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.team-section-about div.main-team div.team-title div.team-button button a {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.team-section-about div.main-team div.team-card {
+    width: 100%;
+    flex-wrap: nowrap;
+  }
+
+  main section.team-section-about div.main-team div.team-card div.health-team div.health-desc h4,
+  main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc h4,
+  main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.team-section-about div.main-team div.team-card div.health-team div.health-desc p,
+  main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc p,
+  main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Team Section */
+  /* Last About Page Styles */
+
+  /* First Product Page Styles */
+  /* First Hero Section */
+  main section.hero-section-product {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-product div.main-hero {
+    width: 50%;
+  }
+
+  main section.hero-section-product div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1024px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-product div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Hero Section */
+
+  /* First Product Adultcow Section */
+  main section.adultcow-section-product div.adultcow-title div.adultcow-description h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.adultcow-section-product div.adultcow-title div.adultcow-description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card {
+    gap: 30px;
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card,
+  main section.adultcow-section-product div.adultcow-card div.po-card,
+  main section.adultcow-section-product div.adultcow-card div.simental-card,
+  main section.adultcow-section-product div.adultcow-card div.bali-card {
+    width: 31%;
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description h4,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description h4,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description h4,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-age p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-price p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-age p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-price p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button button#adult-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Product Adultcow Section */
+
+  /* First Product Calftcow Section */
+  main section.calfcow-section-product div.calfcow-title div.calfcow-description h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.calfcow-section-product div.calfcow-title div.calfcow-description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card {
+    gap: 30px;
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card,
+  main section.calfcow-section-product div.calfcow-card div.po-card,
+  main section.calfcow-section-product div.calfcow-card div.simental-card,
+  main section.calfcow-section-product div.calfcow-card div.bali-card {
+    width: 31%;
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description h4,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description h4,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description h4,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-age p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-price p,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button button#calf-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Product Calfcow Section */
+
+  /* First Product Feed Section */
+  main section.feed-section-product div.feed-title div.feed-description h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.feed-section-product div.feed-title div.feed-description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.feed-section-product div.feed-card {
+    gap: 30px;
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card,
+  main section.feed-section-product div.feed-card div.silase-card,
+  main section.feed-section-product div.feed-card div.bran-card {
+    width: 31%;
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.corn-description h4,
+  main section.feed-section-product div.feed-card div.silase-card div.silase-description h4,
+  main section.feed-section-product div.feed-card div.bran-card div.bran-description h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.corn-description p,
+  main section.feed-section-product div.feed-card div.silase-card div.silase-description p,
+  main section.feed-section-product div.feed-card div.bran-card div.bran-description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.feed-button,
+  main section.feed-section-product div.feed-card div.silase-card div.feed-button,
+  main section.feed-section-product div.feed-card div.bran-card div.feed-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.feed-button button#feed-button,
+  main section.feed-section-product div.feed-card div.silase-card div.feed-button button#feed-button,
+  main section.feed-section-product div.feed-card div.bran-card div.feed-button button#feed-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Product Feed Section */
+
+  /* First Product Unit Section */
+  main section.unit-section-product div.unit-title div.unit-description h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.unit-section-product div.unit-title div.unit-description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.unit-section-product div.unit-card {
+    gap: 30px;
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card,
+  main section.unit-section-product div.unit-card div.canter-card,
+  main section.unit-section-product div.unit-card div.hino-card {
+    width: 31%;
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.l300-description h4,
+  main section.unit-section-product div.unit-card div.canter-card div.canter-description h4,
+  main section.unit-section-product div.unit-card div.hino-card div.hino-description h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.l300-description p,
+  main section.unit-section-product div.unit-card div.canter-card div.canter-description p,
+  main section.unit-section-product div.unit-card div.hino-card div.hino-description p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.unit-button,
+  main section.unit-section-product div.unit-card div.canter-card div.unit-button,
+  main section.unit-section-product div.unit-card div.hino-card div.unit-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.unit-button button#unit-button,
+  main section.unit-section-product div.unit-card div.canter-card div.unit-button button#unit-button,
+  main section.unit-section-product div.unit-card div.hino-card div.unit-button button#unit-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Product Unit Section */
+  /* Last Product Page Styles */
+
+  /* First Gallery Page Styles */
+  /* First Hero Section */
+  main section.hero-section-gallery {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-gallery div.main-hero {
+    width: 50%;
+  }
+
+  main section.hero-section-gallery div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1024px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-gallery div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Hero Section */
+
+  /* First Gallery Section */
+  main section.activities-section-gallery div.activities-header div.activities-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.facilities-section-gallery div.facilities-header div.facilities-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.livestock-section-gallery div.livestock-header div.livestock-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+
+  main section.feed-section-gallery div.feed-header div.feed-title h1 {
+    font-size: var(--subheading-desktop-1024px);
+  }
+  /* Last Gallery Section */
+  /* Last Gallery Page Styles */
+
+  /* First Contact Page Styles */
+  /* First Hero Section */
+  main section.hero-section-contact {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-contact div.main-hero {
+    width: 50%;
+  }
+
+  main section.hero-section-contact div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1024px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-contact div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Hero Section */
+
+  /* First Branding Section */
+  main section.branding-section-contact div.branding-card {
+    gap: 40px;
+  }
+
+  main section.branding-section-contact div.branding-card div.experience-card,
+  main section.branding-section-contact div.branding-card div.population-card,
+  main section.branding-section-contact div.branding-card div.client-card,
+  main section.branding-section-contact div.branding-card div.quality-card {
+    width: 25%;
+  }
+
+  main section.branding-section-contact div.branding-card div.experience-card div.experience-desc h4,
+  main section.branding-section-contact div.branding-card div.population-card div.population-desc h4,
+  main section.branding-section-contact div.branding-card div.client-card div.client-desc h4,
+  main section.branding-section-contact div.branding-card div.quality-card div.quality-desc h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.branding-section-contact div.branding-card div.experience-card div.experience-desc p,
+  main section.branding-section-contact div.branding-card div.population-card div.population-desc p,
+  main section.branding-section-contact div.branding-card div.client-card div.client-desc p,
+  main section.branding-section-contact div.branding-card div.quality-card div.quality-desc p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Branding Section */
+
+  /* First Form Section */
+  main section.form-section-contact div.form-contact {
+    flex-direction: row;
+  }
+
+  main section.form-section-contact div.form-contact div.form-input div.form-title h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.form-section-contact div.form-contact div.form-input div.form-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.form-section-contact div.maps-location div.maps-title h4 {
+    font-size: var(--headline-desktop-1024px);
+  }
+
+  main section.form-section-contact div.maps-location div.maps-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  main section.form-section-contact div.form-input div.form-button button a {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Form Section */
+  /* Last Contact Page Styles */
+
+  /* First Footer Styles */
+  footer.footer div.main-footer {
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  footer.footer div.main-footer div.footer-brand {
+    width: 50%;
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-title h1 {
+    font-size: var(--heading-desktop-1024px);
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-title p {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-sosmed {
+    width: 50%;
+  }
+
+  footer.footer div.main-footer div.footer-menu {
+    width: 30%;
+  }
+
+  footer.footer div.main-footer div.footer-menu div.footer-nav h4,
+  footer.footer div.main-footer div.footer-menu div.footer-service h4 {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  footer.footer div.main-footer div.footer-menu div.footer-nav ul li a,
+  footer.footer div.main-footer div.footer-menu div.footer-service ul li a {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  footer.footer div.main-footer div.footer-address {
+    width: 50%;
+  }
+
+  footer.footer div.main-footer div.footer-address div.address-farm div.title,
+  footer.footer div.main-footer div.footer-address div.address-phone div.title,
+  footer.footer div.main-footer div.footer-address div.address-web div.title,
+  footer.footer div.main-footer div.footer-address div.work-time div.title {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+
+  footer.footer div.copy-right h4 {
+    font-size: var(--paragraph-desktop-1024px);
+  }
+  /* Last Footer Styles */
+}
+
+@media screen and (min-width: 1280px) {
+  /* First Header Styles */
+  header.header div.main-header nav.header-nav ul {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Header Styles */
+
+  /* First Home Page Styles */
+  /* First Hero Section */
+  main section.hero-section-home {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-home div.main-hero {
+    width: 42%;
+  }
+
+  main section.hero-section-home div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1280px);
+    margin-bottom: 10px;
+  }
+
+  main section.hero-section-home div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.hero-section-home div.main-hero div.hero-button button#contact-button {
+    height: 50px;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.hero-section-home div.main-hero div.hero-button button#products-button {
+    height: 50px;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Hero Section */
+
+  /* First Branding Section */
+  main section.branding-section-home div.branding-card {
+    gap: 30px;
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card,
+  main section.branding-section-home div.branding-card div.population-card,
+  main section.branding-section-home div.branding-card div.client-card,
+  main section.branding-section-home div.branding-card div.quality-card {
+    width: 20%;
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card div.experience-desc h4,
+  main section.branding-section-home div.branding-card div.population-card div.population-desc h4,
+  main section.branding-section-home div.branding-card div.client-card div.client-desc h4,
+  main section.branding-section-home div.branding-card div.quality-card div.quality-desc h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.branding-section-home div.branding-card div.experience-card div.experience-desc p,
+  main section.branding-section-home div.branding-card div.population-card div.population-desc p,
+  main section.branding-section-home div.branding-card div.client-card div.client-desc p,
+  main section.branding-section-home div.branding-card div.quality-card div.quality-desc p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Branding Section */
+
+  /* First About Section */
+  main section.about-section-home div.main-about div.about-img {
+    width: 50%;
+    height: auto;
+    align-items: center;
+    display: block;
+  }
+
+  main section.about-section-home div.main-about div.about-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.about-section-home div.main-about div.about-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-description h4,
+  main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-description h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.about-section-home div.main-about div.about-title div.vm-card div.visi div.visi-description p,
+  main section.about-section-home div.main-about div.about-title div.vm-card div.misi div.misi-description p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last About Section */
+
+  /* First System Section */
+  main section.system-section-home div.system-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.system-section-home div.system-card {
+    flex-wrap: nowrap;
+    flex-direction: row;
+  }
+
+  main section.system-section-home div.system-card div.health-card,
+  main section.system-section-home div.system-card div.cage-card,
+  main section.system-section-home div.system-card div.envoirement-card,
+  main section.system-section-home div.system-card div.delivery-card {
+    width: 25%;
+  }
+
+  main section.system-section-home div.system-card div.health-card div.health-desc h4,
+  main section.system-section-home div.system-card div.cage-card div.cage-desc h4,
+  main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc h4,
+  main section.system-section-home div.system-card div.delivery-card div.delivery-desc h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.system-section-home div.system-card div.health-card div.health-desc ul li p,
+  main section.system-section-home div.system-card div.cage-card div.cage-desc ul li p,
+  main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc ul li p,
+  main section.system-section-home div.system-card div.delivery-card div.delivery-desc ul li p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last System Section */
+
+  /* First Product Section */
+  main section.adultcow-section-home div.adultcow-title div.adultcow-icon {
+    width: 200px;
+    height: auto;
+  }
+
+  main section.adultcow-section-home div.adultcow-title div.adultcow-description h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.adultcow-section-home div.adultcow-title div.adultcow-description p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card {
+    flex-wrap: nowrap;
+    gap: 30px;
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card,
+  main section.adultcow-section-home div.adultcow-card div.po-card,
+  main section.adultcow-section-home div.adultcow-card div.simental-card,
+  main section.adultcow-section-home div.adultcow-card div.bali-card {
+    width: 30%;
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description h4,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description h4,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description h4,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-age p,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.po-description div.po-price p,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.adultcow-section-home div.adultcow-card div.limousin-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.po-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.simental-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-home div.adultcow-card div.bali-card div.adultcow-button button#adult-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Product Section */
+
+  /* First Gallery Section */
+  main section.gallery-section-home div.gallery-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.gallery-section-home div.gallery-card img {
+    width: 22%;
+  }
+  /* Last Gallery Section */
+  /* Last Home Page Styles */
+
+  /* First About Page Styles */
+  /* First Hero Section */
+  main section.hero-section-about {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-about div.main-hero {
+    width: 40%;
+  }
+
+  main section.hero-section-about div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1280px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-about div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.hero-section-about div.main-hero div.hero-button button#contact-button {
+    height: 50px;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Hero Section */
+
+  /* First About Section */
+  main section.about-section-about div.main-about {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+
+  main section.about-section-about div.main-about div.about-img {
+    width: 30%;
+    height: auto;
+    display: block;
+  }
+
+  main section.about-section-about div.main-about div.about-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--border-radius-large);
+    border: var(--border-solid-medium-dark);
+    box-sizing: border-box;
+  }
+
+  main section.about-section-about div.main-about div.about-title {
+    width: 70%;
+    height: auto;
+  }
+
+  main section.about-section-about div.main-about div.about-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.about-section-about div.main-about div.about-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last About Section */
+
+  /* First Branding Section */
+  main section.branding-section-about div.branding-card {
+    flex-wrap: nowrap;
+    gap: 30px;
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card,
+  main section.branding-section-about div.branding-card div.population-card,
+  main section.branding-section-about div.branding-card div.client-card,
+  main section.branding-section-about div.branding-card div.quality-card {
+    width: 20%;
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card div.experience-desc h4,
+  main section.branding-section-about div.branding-card div.population-card div.population-desc h4,
+  main section.branding-section-about div.branding-card div.client-card div.client-desc h4,
+  main section.branding-section-about div.branding-card div.quality-card div.quality-desc h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.branding-section-about div.branding-card div.experience-card div.experience-desc p,
+  main section.branding-section-about div.branding-card div.population-card div.population-desc p,
+  main section.branding-section-about div.branding-card div.client-card div.client-desc p,
+  main section.branding-section-about div.branding-card div.quality-card div.quality-desc p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Branding Section */
+
+  /* First Value Section */
+  main section.value-section-about div.main-value {
+    flex-wrap: nowrap;
+  }
+
+  main section.value-section-about div.main-value div.core-value {
+    width: 60%;
+    height: auto;
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-title h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-title p {
+    width: 60%;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-icon {
+    gap: 20px;
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description h4,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.value-section-about div.main-value div.core-value div.core-icon div.integrity-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.quality-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description p,
+  main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi {
+    width: 40%;
+    height: auto;
+    flex-wrap: wrap;
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.visi,
+  main section.value-section-about div.main-value div.visi-misi div.misi {
+    width: 100%;
+    flex-direction: row;
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc h4,
+  main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Value Section */
+
+  /* First Team Section */
+  main section.team-section-about div.main-team div.team-title {
+    width: 30%;
+    height: auto;
+  }
+
+  main section.team-section-about div.main-team div.team-title div.team-button {
+    width: 80%;
+    height: 50px;
+  }
+
+  main section.team-section-about div.main-team div.team-title h4 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.team-section-about div.main-team div.team-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.team-section-about div.main-team div.team-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.team-section-about div.main-team div.team-title div.team-button button a {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.team-section-about div.main-team div.team-card {
+    width: 65%;
+  }
+
+  main section.team-section-about div.main-team div.team-card div.health-team div.health-desc h4,
+  main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc h4,
+  main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.team-section-about div.main-team div.team-card div.health-team div.health-desc p,
+  main section.team-section-about div.main-team div.team-card div.feed-team div.feed-desc p,
+  main section.team-section-about div.main-team div.team-card div.delivery-team div.delivery-desc p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Team Section */
+  /* Last About Page Styles */
+
+  /* First Product Page Styles */
+  /* First Hero Section */
+  main section.hero-section-product {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-product div.main-hero {
+    width: 40%;
+  }
+
+  main section.hero-section-product div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1280px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-product div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Hero Section */
+
+  /* First Product Adultcow Section */
+  main section.adultcow-section-product div.adultcow-title div.adultcow-description h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.adultcow-section-product div.adultcow-title div.adultcow-description p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card {
+    flex-wrap: nowrap;
+    gap: 30px;
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card,
+  main section.adultcow-section-product div.adultcow-card div.po-card,
+  main section.adultcow-section-product div.adultcow-card div.simental-card,
+  main section.adultcow-section-product div.adultcow-card div.bali-card {
+    width: 30%;
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description h4,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description h4,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description h4,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-age p,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.po-description div.po-price p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-age p,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.simental-description div.simental-price p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.adultcow-section-product div.adultcow-card div.limousin-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.po-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.simental-card div.adultcow-button button#adult-button,
+  main section.adultcow-section-product div.adultcow-card div.bali-card div.adultcow-button button#adult-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Product Adultcow Section */
+
+  /* First Product Calfcow Section */
+  main section.calfcow-section-product div.calfcow-title div.calfcow-description h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.calfcow-section-product div.calfcow-title div.calfcow-description p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card {
+    flex-wrap: nowrap;
+    gap: 30px;
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card,
+  main section.calfcow-section-product div.calfcow-card div.po-card,
+  main section.calfcow-section-product div.calfcow-card div.simental-card,
+  main section.calfcow-section-product div.calfcow-card div.bali-card {
+    width: 30%;
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description h4,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description h4,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description h4,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-age p,
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.limousin-description div.limousin-price p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-age p,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.po-description div.po-price p,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-age p,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.simental-description div.simental-price p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-heavy p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-age p,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.bali-description div.bali-price p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.calfcow-section-product div.calfcow-card div.limousin-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.po-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.simental-card div.calfcow-button button#calf-button,
+  main section.calfcow-section-product div.calfcow-card div.bali-card div.calfcow-button button#calf-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Product Calfcow Section */
+
+  /* First Product Unit Section */
+  main section.unit-section-product div.unit-title div.unit-description h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.unit-section-product div.unit-title div.unit-description p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.unit-section-product div.unit-card {
+    flex-wrap: nowrap;
+    gap: 30px;
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card,
+  main section.unit-section-product div.unit-card div.canter-card,
+  main section.unit-section-product div.unit-card div.hino-card {
+    width: 30%;
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.l300-description h4,
+  main section.unit-section-product div.unit-card div.canter-card div.canter-description h4,
+  main section.unit-section-product div.unit-card div.hino-card div.hino-description h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.l300-description div.l300-capacity p,
+  main section.unit-section-product div.unit-card div.l300-card div.l300-description div.l300-price p,
+  main section.unit-section-product div.unit-card div.canter-card div.canter-description div.canter-capacity p,
+  main section.unit-section-product div.unit-card div.canter-card div.canter-description div.canter-price p,
+  main section.unit-section-product div.unit-card div.hino-card div.hino-description div.hino-capacity p,
+  main section.unit-section-product div.unit-card div.hino-card div.hino-description div.hino-price p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.unit-button,
+  main section.unit-section-product div.unit-card div.canter-card div.unit-button,
+  main section.unit-section-product div.unit-card div.hino-card div.unit-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.unit-section-product div.unit-card div.l300-card div.unit-button button#unit-button,
+  main section.unit-section-product div.unit-card div.canter-card div.unit-button button#unit-button,
+  main section.unit-section-product div.unit-card div.hino-card div.unit-button button#unit-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Product Feed Section */
+  /* Last Product Page Styles */
+
+  /* First Gallery Page Styles */
+  /* First Hero Section */
+  main section.hero-section-gallery {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-gallery div.main-hero {
+    width: 40%;
+  }
+
+  main section.hero-section-gallery div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1280px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-gallery div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Hero Section */
+
+  /* First Gallery Section */
+  main section.activities-section-gallery div.activities-header div.activities-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.facilities-section-gallery div.facilities-header div.facilities-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.livestock-section-gallery div.livestock-header div.livestock-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.feed-section-gallery div.feed-header div.feed-title h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+  /* Last Gallery Section */
+  /* Last Gallery Page Styles */
+
+  /* First Contact Page Styles */
+  /* First Hero Section */
+  main section.hero-section-contact {
+    padding: 0 30px;
+  }
+
+  main section.hero-section-contact div.main-hero {
+    width: 40%;
+  }
+
+  main section.hero-section-contact div.main-hero div.hero-title h1 {
+    font-size: var(--heading-desktop-1280px);
+    margin: 20px 0;
+  }
+
+  main section.hero-section-contact div.main-hero div.hero-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Hero Section */
+
+  /* First Branding Section */
+  main section.branding-section-contact div.branding-card {
+    flex-wrap: nowrap;
+    gap: 30px;
+  }
+
+  main section.branding-section-contact div.branding-card div.experience-card,
+  main section.branding-section-contact div.branding-card div.population-card,
+  main section.branding-section-contact div.branding-card div.client-card,
+  main section.branding-section-contact div.branding-card div.quality-card {
+    width: 20%;
+  }
+
+  main section.branding-section-contact div.branding-card div.experience-card div.experience-desc h4,
+  main section.branding-section-contact div.branding-card div.population-card div.population-desc h4,
+  main section.branding-section-contact div.branding-card div.client-card div.client-desc h4,
+  main section.branding-section-contact div.branding-card div.quality-card div.quality-desc h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.branding-section-contact div.branding-card div.experience-card div.experience-desc p,
+  main section.branding-section-contact div.branding-card div.population-card div.population-desc p,
+  main section.branding-section-contact div.branding-card div.client-card div.client-desc p,
+  main section.branding-section-contact div.branding-card div.quality-card div.quality-desc p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Branding Section */
+
+  /* First Form Section */
+  main section.form-section-contact div.form-contact {
+    flex-direction: row;
+  }
+
+  main section.form-section-contact div.form-contact div.form-input div.form-title h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.form-section-contact div.form-contact div.form-input div.form-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.form-section-contact div.maps-location div.maps-title h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.form-section-contact div.maps-location div.maps-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Form Section */
+  /* Last Contact Page Styles */
+
+  /* First Footer Styles */
+  footer.footer div.main-footer {
+    align-items: center;
+  }
+
+  footer.footer div.main-footer div.footer-brand {
+    width: 40%;
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-title h1 {
+    font-size: var(--heading-desktop-1280px);
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-title p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  footer.footer div.main-footer div.footer-brand div.brand-sosmed {
+    width: 40%;
+  }
+
+  footer.footer div.main-footer div.footer-menu {
+    justify-content: space-between;
+    width: 20%;
+  }
+
+  footer.footer div.main-footer div.footer-menu div.footer-nav h4,
+  footer.footer div.main-footer div.footer-menu div.footer-service h4 {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  footer.footer div.main-footer div.footer-menu div.footer-nav ul li a,
+  footer.footer div.main-footer div.footer-menu div.footer-service ul li a {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  footer.footer div.main-footer div.footer-address {
+    width: 22%;
+  }
+
+  footer.footer div.main-footer div.footer-address div.address-farm div.title,
+  footer.footer div.main-footer div.footer-address div.address-phone div.title,
+  footer.footer div.main-footer div.footer-address div.address-web div.title,
+  footer.footer div.main-footer div.footer-address div.work-time div.title {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  footer.footer div.copy-right h4 {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Footer Styles */
+}
