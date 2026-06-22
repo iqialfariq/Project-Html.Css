@@ -444,7 +444,7 @@ main section.system-section-home div.system-card div.cage-card div.cage-desc ul,
 main section.system-section-home div.system-card div.envoirement-card div.envoirement-desc ul,
 main section.system-section-home div.system-card div.delivery-card div.delivery-desc ul {
   list-style: disc;
-  padding-left: 20px;
+  padding-left: 15px;
   margin: 10px 0;
 }
 
@@ -953,6 +953,11 @@ main section.value-section-about div.main-value div.core-value {
   height: auto;
 }
 
+main section.value-section-about div.main-value div.core-value div.core-title {
+  width: 100%;
+  height: auto;
+}
+
 main section.value-section-about div.main-value div.core-value div.core-title h4 {
   font-size: var(--headline-mobile-480px);
   font-weight: var(--font-weight-bold);
@@ -962,14 +967,14 @@ main section.value-section-about div.main-value div.core-value div.core-title h4
 main section.value-section-about div.main-value div.core-value div.core-title h1 {
   font-size: var(--subheading-mobile-480px);
   font-weight: var(--font-weight-bold);
+  line-height: 1.2;
   margin: 10px 0;
 }
 
 main section.value-section-about div.main-value div.core-value div.core-title p {
-  width: 100%;
   font-size: var(--paragraph-mobile-480px);
   color: var(--text-color-dark);
-  line-height: 1.5;
+  line-height: 1.4;
   margin-bottom: 40px;
 }
 
@@ -1021,7 +1026,7 @@ main section.value-section-about div.main-value div.core-value div.core-icon div
 main section.value-section-about div.main-value div.core-value div.core-icon div.innovation-icon div.description p,
 main section.value-section-about div.main-value div.core-value div.core-icon div.sustainability-icon div.description p {
   font-size: var(--paragraph-mobile-480px);
-  line-height: 1.5;
+  line-height: 1.4;
   color: var(--text-color-dark);
   margin-top: 10px;
 }
@@ -1067,14 +1072,14 @@ main section.value-section-about div.main-value div.visi-misi div.misi div.misi-
 
 main section.value-section-about div.main-value div.visi-misi div.visi div.visi-desc p {
   font-size: var(--paragraph-mobile-480px);
-  line-height: 1.5;
+  line-height: 1.4;
   color: var(--text-color-dark);
   margin: 10px 0;
 }
 
 main section.value-section-about div.main-value div.visi-misi div.misi div.misi-desc p {
   font-size: var(--paragraph-mobile-480px);
-  line-height: 1.5;
+  line-height: 1.4;
   list-style: disc;
   color: var(--text-color-dark);
   margin-top: 10px;
@@ -1113,12 +1118,13 @@ main section.team-section-about div.main-team div.team-title h1 {
   width: 100%;
   font-size: var(--subheading-mobile-480px);
   font-weight: var(--font-weight-bold);
+  line-height: 1.4;
   margin: 10px 0;
 }
 
 main section.team-section-about div.main-team div.team-title p {
   font-size: var(--paragraph-mobile-480px);
-  line-height: 1.5;
+  line-height: 1.4;
   margin-bottom: 20px;
 }
 
@@ -2529,7 +2535,7 @@ main section.form-section-contact {
   max-width: 100vw;
   height: auto;
   padding: 60px 20px;
-  background-color: var(--section-color-2);
+  /* background-color: var(--section-color-2); */
 }
 
 main section.form-section-contact div.form-contact {
@@ -2538,6 +2544,7 @@ main section.form-section-contact div.form-contact {
   display: flex;
   flex-direction: column;
   gap: 40px;
+  overflow: hidden;
 }
 
 main section.form-section-contact div.form-contact div.form-input {
@@ -2576,6 +2583,7 @@ main section.form-section-contact div.form-contact div.form-input form div.input
   box-sizing: border-box;
   border: var(--border-solid-medium-dark);
   border-radius: var(--border-radius-large);
+  font-family: var(--font-main);
 }
 
 main section.form-section-contact div.form-contact div.form-input form div.input-email {
@@ -2588,6 +2596,7 @@ main section.form-section-contact div.form-contact div.form-input form div.input
   resize: vertical;
   padding: 10px;
   box-sizing: border-box;
+  font-family: var(--font-main);
   border: var(--border-solid-medium-dark);
   border-radius: var(--border-radius-large);
 }
@@ -2603,6 +2612,7 @@ main section.form-section-contact div.form-contact div.form-input form div.text-
   resize: vertical;
   padding: 10px;
   box-sizing: border-box;
+  font-family: var(--font-main);
   border: var(--border-solid-medium-dark);
   border-radius: var(--border-radius-large);
 }
@@ -2628,7 +2638,7 @@ main section.form-section-contact div.maps-location div.maps-title p {
 
 main section.form-section-contact div.maps-location iframe {
   width: 100%;
-  height: 360px;
+  height: 425px;
 }
 
 main section.form-section-contact div.form-input div.form-button {
@@ -2694,6 +2704,7 @@ footer.footer div.main-footer div.footer-brand div.brand-title h1 {
 footer.footer div.main-footer div.footer-brand div.brand-title p {
   font-size: var(--paragraph-mobile-480px);
   color: var(--text-color-light);
+  line-height: 1.4;
   margin: 20px 0;
 }
 
@@ -4946,6 +4957,57 @@ footer.footer div.copy-right h4 {
   }
   /* Last Product Calfcow Section */
 
+  /* First Product Feed Section */
+  main section.feed-section-product div.feed-title div.feed-description h1 {
+    font-size: var(--subheading-desktop-1280px);
+  }
+
+  main section.feed-section-product div.feed-title div.feed-description p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.feed-section-product div.feed-card {
+    flex-wrap: nowrap;
+    gap: 30px;
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card,
+  main section.feed-section-product div.feed-card div.silase-card,
+  main section.feed-section-product div.feed-card div.bran-card {
+    width: 30%;
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.corn-description h4,
+  main section.feed-section-product div.feed-card div.silase-card div.silase-description h4,
+  main section.feed-section-product div.feed-card div.bran-card div.bran-description h4 {
+    font-size: var(--headline-desktop-1280px);
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.corn-description div.corn-heavy p,
+  main section.feed-section-product div.feed-card div.corn-card div.corn-description div.corn-price p,
+  main section.feed-section-product div.feed-card div.silase-card div.silase-description div.silase-heavy p,
+  main section.feed-section-product div.feed-card div.silase-card div.silase-description div.silase-price p,
+  main section.feed-section-product div.feed-card div.bran-card div.bran-description div.bran-heavy p,
+  main section.feed-section-product div.feed-card div.bran-card div.bran-description div.bran-price p {
+    font-size: var(--paragraph-desktop-1280px);
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.feed-button,
+  main section.feed-section-product div.feed-card div.silase-card div.feed-button,
+  main section.feed-section-product div.feed-card div.bran-card div.feed-button {
+    width: 100%;
+    height: 45px;
+  }
+
+  main section.feed-section-product div.feed-card div.corn-card div.feed-button button#unit-button,
+  main section.feed-section-product div.feed-card div.silase-card div.feed-button button#unit-button,
+  main section.feed-section-product div.feed-card div.bran-card div.feed-button button#unit-button {
+    width: 100%;
+    height: 45px;
+    font-size: var(--paragraph-desktop-1280px);
+  }
+  /* Last Product Feed Section */
+
   /* First Product Unit Section */
   main section.unit-section-product div.unit-title div.unit-description h1 {
     font-size: var(--subheading-desktop-1280px);
@@ -4995,7 +5057,7 @@ footer.footer div.copy-right h4 {
     height: 45px;
     font-size: var(--paragraph-desktop-1280px);
   }
-  /* Last Product Feed Section */
+  /* Last Product Unit Section */
   /* Last Product Page Styles */
 
   /* First Gallery Page Styles */
